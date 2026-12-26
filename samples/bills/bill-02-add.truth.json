@@ -1,0 +1,72 @@
+{
+ "file": "bill-02-add.png",
+ "kind": "png",
+ "supplier": "Alpha Demo Distributors",
+ "invoiceNo": "ADD/26-27/0710",
+ "date": "20/12/2026",
+ "items": [
+  {
+   "name": "DOCET 80 MG TABLET",
+   "batch": "LU8753",
+   "expiry": "10/2027",
+   "qty": 24,
+   "rate": 138.42,
+   "mrp": 219,
+   "amount": 3322.08
+  },
+  {
+   "name": "SIVENLAR 120 MG TABLET",
+   "batch": "NW1511",
+   "expiry": "09/2028",
+   "qty": 50,
+   "rate": 171.6,
+   "mrp": 242,
+   "amount": 8580
+  },
+  {
+   "name": "BOLAR 50 MG GEL",
+   "batch": "VZ9569",
+   "expiry": "01/2029",
+   "qty": 52,
+   "rate": 239.95,
+   "mrp": 367,
+   "amount": 12477.4
+  },
+  {
+   "name": "FADUOVA 400 MG TABLET",
+   "batch": "RN4347",
+   "expiry": "03/2027",
+   "qty": 51,
+   "rate": 287.25,
+   "mrp": 393,
+   "amount": 14649.75
+  },
+  {
+   "name": "GUNOQUIL 250 MG CAPSULE",
+   "batch": "MZ2701",
+   "expiry": "07/2028",
+   "qty": 23,
+   "rate": 45.08,
+   "mrp": 71.5,
+   "amount": 1036.84
+  },
+  {
+   "name": "MICORCET 5 MG TABLET",
+   "batch": "LE7727",
+   "expiry": "09/2028",
+   "qty": 15,
+   "rate": 157.78,
+   "mrp": 225,
+   "amount": 2366.7
+  },
+  {
+   "name": "PEVENDOL 100 MG TABLET",
+   "batch": "WJ6754",
+   "expiry": "06/2027",
+   "qty": 10,
+   "rate": 253.38,
+   "mrp": 367,
+   "amount": 2533.8
+  }
+ ]
+}

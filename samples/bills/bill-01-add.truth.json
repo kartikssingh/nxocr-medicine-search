@@ -1,0 +1,90 @@
+{
+ "file": "bill-01-add.png",
+ "kind": "png",
+ "supplier": "Alpha Demo Distributors",
+ "invoiceNo": "ADD/26-27/0922",
+ "date": "18/12/2026",
+ "items": [
+  {
+   "name": "KADUTREL 40 MG TABLET",
+   "batch": "ZZ5781",
+   "expiry": "06/2028",
+   "qty": 6,
+   "rate": 216.72,
+   "mrp": 346,
+   "amount": 1300.32
+  },
+  {
+   "name": "TRINOZOLE 25 MG TABLET",
+   "batch": "WJ5333",
+   "expiry": "02/2029",
+   "qty": 29,
+   "rate": 212.11,
+   "mrp": 316.5,
+   "amount": 6151.19
+  },
+  {
+   "name": "QUIDOL 100 MCG TABLET",
+   "batch": "LL1972",
+   "expiry": "02/2028",
+   "qty": 9,
+   "rate": 115.1,
+   "mrp": 156,
+   "amount": 1035.9
+  },
+  {
+   "name": "JOQUAMID 200 MG TABLET",
+   "batch": "PJ3814",
+   "expiry": "07/2029",
+   "qty": 17,
+   "rate": 38.39,
+   "mrp": 52.5,
+   "amount": 652.63
+  },
+  {
+   "name": "ZELOOVA 0.1% CREAM",
+   "batch": "ZM2603",
+   "expiry": "04/2029",
+   "qty": 24,
+   "rate": 55.95,
+   "mrp": 80.5,
+   "amount": 1342.8
+  },
+  {
+   "name": "QUINOTAN 10 MG SUSPENSION",
+   "batch": "AS7840",
+   "expiry": "02/2028",
+   "qty": 12,
+   "rate": 139.12,
+   "mrp": 207,
+   "amount": 1669.44
+  },
+  {
+   "name": "KAMILAR SYRUP",
+   "batch": "WM5336",
+   "expiry": "10/2029",
+   "qty": 39,
+   "rate": 238.09,
+   "mrp": 356,
+   "amount": 9285.51
+  },
+  {
+   "name": "GUDELVIX 10 MG TABLET",
+   "batch": "TE1469",
+   "expiry": "04/2029",
+   "qty": 58,
+   "rate": 233.22,
+   "mrp": 357,
+   "amount": 13526.76
+  },
+  {
+   "name": "TRIRITREL 2 MG CAPSULE",
+   "batch": "HJ2849",
+   "expiry": "11/2027",
+   "qty": 26,
+   "rate": 71.43,
+   "mrp": 100.5,
+   "amount": 1857.18
+  }
+ ]
+}

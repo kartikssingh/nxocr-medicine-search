@@ -1,0 +1,4502 @@
+[
+ {
+  "id": "M0001",
+  "name": "Ruqualar 500 mg Suspension",
+  "generic": "Paracetamol",
+  "form": "Suspension",
+  "strength": "500 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0002",
+  "name": "Norirex 400 mg Tablet",
+  "generic": "Ibuprofen",
+  "form": "Tablet",
+  "strength": "400 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0003",
+  "name": "Excet 50 mg Tablet",
+  "generic": "Diclofenac",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0004",
+  "name": "Noova 100 mg Tablet",
+  "generic": "Aceclofenac",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0005",
+  "name": "Gunoquil 250 mg Capsule",
+  "generic": "Amoxicillin",
+  "form": "Capsule",
+  "strength": "250 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0006",
+  "name": "Guquil 250 mg Tablet",
+  "generic": "Azithromycin",
+  "form": "Tablet",
+  "strength": "250 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0007",
+  "name": "Bodelmax 200 mg Syrup",
+  "generic": "Cefixime",
+  "form": "Syrup",
+  "strength": "200 mg",
+  "maker": "Demo Pharma",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0008",
+  "name": "Nodeltan 250 mg Tablet",
+  "generic": "Ciprofloxacin",
+  "form": "Tablet",
+  "strength": "250 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0009",
+  "name": "Famid 100 mg Capsule",
+  "generic": "Doxycycline",
+  "form": "Capsule",
+  "strength": "100 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0010",
+  "name": "Noradol 400 mg Tablet",
+  "generic": "Metronidazole",
+  "form": "Tablet",
+  "strength": "400 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0011",
+  "name": "Nocet 10 mg Tablet",
+  "generic": "Cetirizine",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0012",
+  "name": "Sirinex 5 mg Tablet",
+  "generic": "Levocetirizine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0013",
+  "name": "Ultan 120 mg Tablet",
+  "generic": "Fexofenadine",
+  "form": "Tablet",
+  "strength": "120 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0014",
+  "name": "Exnex 10 mg Tablet",
+  "generic": "Montelukast",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0015",
+  "name": "Noduquil 40 mg Tablet",
+  "generic": "Pantoprazole",
+  "form": "Tablet",
+  "strength": "40 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0016",
+  "name": "Nocortan 20 mg Capsule",
+  "generic": "Omeprazole",
+  "form": "Capsule",
+  "strength": "20 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0017",
+  "name": "Vasapin 20 mg Tablet",
+  "generic": "Rabeprazole",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0018",
+  "name": "Midutrel 150 mg Tablet",
+  "generic": "Ranitidine",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0019",
+  "name": "Gulotan 10 mg Suspension",
+  "generic": "Domperidone",
+  "form": "Suspension",
+  "strength": "10 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0020",
+  "name": "Vadumid 4 mg Tablet",
+  "generic": "Ondansetron",
+  "form": "Tablet",
+  "strength": "4 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0021",
+  "name": "Zephadol 1000 mg Tablet",
+  "generic": "Metformin",
+  "form": "Tablet",
+  "strength": "1000 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0022",
+  "name": "Zevix 1 mg Tablet",
+  "generic": "Glimepiride",
+  "form": "Tablet",
+  "strength": "1 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0023",
+  "name": "Sivenpin 50 mg Tablet",
+  "generic": "Sitagliptin",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0024",
+  "name": "Kaxipin 10 mg Tablet",
+  "generic": "Amlodipine",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0025",
+  "name": "Kadutrel 40 mg Tablet",
+  "generic": "Telmisartan",
+  "form": "Tablet",
+  "strength": "40 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0026",
+  "name": "Zequatrel 50 mg Tablet",
+  "generic": "Losartan",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0027",
+  "name": "Gulolar 25 mg Tablet",
+  "generic": "Atenolol",
+  "form": "Tablet",
+  "strength": "25 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0028",
+  "name": "Trimivix 25 mg Tablet",
+  "generic": "Metoprolol",
+  "form": "Tablet",
+  "strength": "25 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0029",
+  "name": "Mivix 20 mg Tablet",
+  "generic": "Atorvastatin",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0030",
+  "name": "Jovenvix 10 mg Tablet",
+  "generic": "Rosuvastatin",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0031",
+  "name": "Ruphalar 75 mg Tablet",
+  "generic": "Clopidogrel",
+  "form": "Tablet",
+  "strength": "75 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0032",
+  "name": "Jolotan 75 mg Tablet",
+  "generic": "Aspirin",
+  "form": "Tablet",
+  "strength": "75 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0033",
+  "name": "Exnonex 50 mcg Tablet",
+  "generic": "Levothyroxine",
+  "form": "Tablet",
+  "strength": "50 mcg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0034",
+  "name": "Guxirex 10 mg Tablet",
+  "generic": "Prednisolone",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0035",
+  "name": "Faquarex 2 mg Inhaler",
+  "generic": "Salbutamol",
+  "form": "Inhaler",
+  "strength": "2 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "200 doses"
+ },
+ {
+  "id": "M0036",
+  "name": "Zevenquil 60000 IU Capsule",
+  "generic": "Vitamin D3",
+  "form": "Capsule",
+  "strength": "60000 IU",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0037",
+  "name": "Vaquarex 500 mg Tablet",
+  "generic": "Calcium Carbonate",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0038",
+  "name": "Lopin 100 mg Tablet",
+  "generic": "Ferrous Ascorbate",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0039",
+  "name": "Bocorzole 5 mg Tablet",
+  "generic": "Folic Acid",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0040",
+  "name": "Nobeltan 1500 mcg Tablet",
+  "generic": "Methylcobalamin",
+  "form": "Tablet",
+  "strength": "1500 mcg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0041",
+  "name": "Rudupin Syrup",
+  "generic": "Multivitamin",
+  "form": "Syrup",
+  "strength": "",
+  "maker": "Placeholder Remedies",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0042",
+  "name": "Extormid 21 g Sachet",
+  "generic": "Oral Rehydration Salts",
+  "form": "Sachet",
+  "strength": "21 g",
+  "maker": "Sample Labs",
+  "pack": "1x1"
+ },
+ {
+  "id": "M0043",
+  "name": "Guducet 1% Cream",
+  "generic": "Clotrimazole",
+  "form": "Cream",
+  "strength": "1%",
+  "maker": "Placeholder Remedies",
+  "pack": "15 g"
+ },
+ {
+  "id": "M0044",
+  "name": "Helsaquil 2% Ointment",
+  "generic": "Mupirocin",
+  "form": "Ointment",
+  "strength": "2%",
+  "maker": "Fictional Biotech",
+  "pack": "5 g"
+ },
+ {
+  "id": "M0045",
+  "name": "Ulvenrex 0.1% Cream",
+  "generic": "Betamethasone",
+  "form": "Cream",
+  "strength": "0.1%",
+  "maker": "Example Healthcare",
+  "pack": "30 g"
+ },
+ {
+  "id": "M0046",
+  "name": "Trizen 150 mg Tablet",
+  "generic": "Fluconazole",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0047",
+  "name": "Zepin 400 mg Tablet",
+  "generic": "Albendazole",
+  "form": "Tablet",
+  "strength": "400 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0048",
+  "name": "Extorcet 12 mg Tablet",
+  "generic": "Ivermectin",
+  "form": "Tablet",
+  "strength": "12 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0049",
+  "name": "Zeducet 10 mg/5 ml Syrup",
+  "generic": "Dextromethorphan",
+  "form": "Syrup",
+  "strength": "10 mg/5 ml",
+  "maker": "Sample Labs",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0050",
+  "name": "Nonex 30 mg Tablet",
+  "generic": "Ambroxol",
+  "form": "Tablet",
+  "strength": "30 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0051",
+  "name": "Helbelquil 2 mg Capsule",
+  "generic": "Loperamide",
+  "form": "Capsule",
+  "strength": "2 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0052",
+  "name": "Pequil 50 mg Tablet",
+  "generic": "Sertraline",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0053",
+  "name": "Doduzole 10 mg Tablet",
+  "generic": "Escitalopram",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0054",
+  "name": "Rupin 300 mg Capsule",
+  "generic": "Gabapentin",
+  "form": "Capsule",
+  "strength": "300 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0055",
+  "name": "Ulmid 50 mg Capsule",
+  "generic": "Tramadol",
+  "form": "Capsule",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0056",
+  "name": "Trirarex 500 mg Tablet",
+  "generic": "Paracetamol",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0057",
+  "name": "Ruphamid 200 mg Tablet",
+  "generic": "Ibuprofen",
+  "form": "Tablet",
+  "strength": "200 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0058",
+  "name": "Trimirex 100 mg Tablet",
+  "generic": "Diclofenac",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0059",
+  "name": "Pevendol 100 mg Tablet",
+  "generic": "Aceclofenac",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0060",
+  "name": "Micet 500 mg Syrup",
+  "generic": "Amoxicillin",
+  "form": "Syrup",
+  "strength": "500 mg",
+  "maker": "Demo Pharma",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0061",
+  "name": "Zecet 500 mg Syrup",
+  "generic": "Azithromycin",
+  "form": "Syrup",
+  "strength": "500 mg",
+  "maker": "Example Healthcare",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0062",
+  "name": "Kaova 200 mg Syrup",
+  "generic": "Cefixime",
+  "form": "Syrup",
+  "strength": "200 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0063",
+  "name": "Helvix 250 mg Tablet",
+  "generic": "Ciprofloxacin",
+  "form": "Tablet",
+  "strength": "250 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0064",
+  "name": "Zezole 100 mg Capsule",
+  "generic": "Doxycycline",
+  "form": "Capsule",
+  "strength": "100 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0065",
+  "name": "Bomipin 200 mg Tablet",
+  "generic": "Metronidazole",
+  "form": "Tablet",
+  "strength": "200 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0066",
+  "name": "Facet 5 mg Tablet",
+  "generic": "Cetirizine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0067",
+  "name": "Rutan 5 mg Tablet",
+  "generic": "Levocetirizine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0068",
+  "name": "Jomid 180 mg Tablet",
+  "generic": "Fexofenadine",
+  "form": "Tablet",
+  "strength": "180 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0069",
+  "name": "Jotorquil 10 mg Tablet",
+  "generic": "Montelukast",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0070",
+  "name": "Sitorquil 40 mg Tablet",
+  "generic": "Pantoprazole",
+  "form": "Tablet",
+  "strength": "40 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0071",
+  "name": "Zeralar 20 mg Capsule",
+  "generic": "Omeprazole",
+  "form": "Capsule",
+  "strength": "20 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0072",
+  "name": "Ulnex 20 mg Tablet",
+  "generic": "Rabeprazole",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0073",
+  "name": "Jonex 150 mg Tablet",
+  "generic": "Ranitidine",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0074",
+  "name": "Boquazen 10 mg Suspension",
+  "generic": "Domperidone",
+  "form": "Suspension",
+  "strength": "10 mg",
+  "maker": "Example Healthcare",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0075",
+  "name": "Kaquacet 8 mg Tablet",
+  "generic": "Ondansetron",
+  "form": "Tablet",
+  "strength": "8 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0076",
+  "name": "Zelotrel 1000 mg Tablet",
+  "generic": "Metformin",
+  "form": "Tablet",
+  "strength": "1000 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0077",
+  "name": "Kazole 2 mg Tablet",
+  "generic": "Glimepiride",
+  "form": "Tablet",
+  "strength": "2 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0078",
+  "name": "Zetorlar 50 mg Tablet",
+  "generic": "Sitagliptin",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0079",
+  "name": "Helduvix 10 mg Tablet",
+  "generic": "Amlodipine",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0080",
+  "name": "Ullar 80 mg Tablet",
+  "generic": "Telmisartan",
+  "form": "Tablet",
+  "strength": "80 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0081",
+  "name": "Domid 50 mg Tablet",
+  "generic": "Losartan",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0082",
+  "name": "Siravix 50 mg Tablet",
+  "generic": "Atenolol",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0083",
+  "name": "Miquazen 50 mg Tablet",
+  "generic": "Metoprolol",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0084",
+  "name": "Exdelrex 20 mg Tablet",
+  "generic": "Atorvastatin",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0085",
+  "name": "Quiduquil 10 mg Tablet",
+  "generic": "Rosuvastatin",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0086",
+  "name": "Novenrex 75 mg Tablet",
+  "generic": "Clopidogrel",
+  "form": "Tablet",
+  "strength": "75 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0087",
+  "name": "Ulvenova 150 mg Tablet",
+  "generic": "Aspirin",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0088",
+  "name": "Simidol 50 mcg Tablet",
+  "generic": "Levothyroxine",
+  "form": "Tablet",
+  "strength": "50 mcg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0089",
+  "name": "Sidelmid 5 mg Tablet",
+  "generic": "Prednisolone",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0090",
+  "name": "Miquapin 2 mg Inhaler",
+  "generic": "Salbutamol",
+  "form": "Inhaler",
+  "strength": "2 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "200 doses"
+ },
+ {
+  "id": "M0091",
+  "name": "Zequazen 60000 IU Capsule",
+  "generic": "Vitamin D3",
+  "form": "Capsule",
+  "strength": "60000 IU",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0092",
+  "name": "Bophanex 500 mg Tablet",
+  "generic": "Calcium Carbonate",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0093",
+  "name": "Gudelmid 100 mg Tablet",
+  "generic": "Ferrous Ascorbate",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0094",
+  "name": "Mitorova 5 mg Tablet",
+  "generic": "Folic Acid",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0095",
+  "name": "Exmid 1500 mcg Tablet",
+  "generic": "Methylcobalamin",
+  "form": "Tablet",
+  "strength": "1500 mcg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0096",
+  "name": "Locet Syrup",
+  "generic": "Multivitamin",
+  "form": "Syrup",
+  "strength": "",
+  "maker": "Sample Labs",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0097",
+  "name": "Cytrel 21 g Sachet",
+  "generic": "Oral Rehydration Salts",
+  "form": "Sachet",
+  "strength": "21 g",
+  "maker": "Placeholder Remedies",
+  "pack": "1x1"
+ },
+ {
+  "id": "M0098",
+  "name": "Exvencet 1% Cream",
+  "generic": "Clotrimazole",
+  "form": "Cream",
+  "strength": "1%",
+  "maker": "Sample Labs",
+  "pack": "30 g"
+ },
+ {
+  "id": "M0099",
+  "name": "Triquavix 2% Ointment",
+  "generic": "Mupirocin",
+  "form": "Ointment",
+  "strength": "2%",
+  "maker": "Demo Pharma",
+  "pack": "5 g"
+ },
+ {
+  "id": "M0100",
+  "name": "Quirex 0.1% Cream",
+  "generic": "Betamethasone",
+  "form": "Cream",
+  "strength": "0.1%",
+  "maker": "Example Healthcare",
+  "pack": "30 g"
+ },
+ {
+  "id": "M0101",
+  "name": "Gumid 150 mg Tablet",
+  "generic": "Fluconazole",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0102",
+  "name": "Ruova 400 mg Suspension",
+  "generic": "Albendazole",
+  "form": "Suspension",
+  "strength": "400 mg",
+  "maker": "Demo Pharma",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0103",
+  "name": "Zebelcet 12 mg Tablet",
+  "generic": "Ivermectin",
+  "form": "Tablet",
+  "strength": "12 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0104",
+  "name": "Cydelova 10 mg/5 ml Syrup",
+  "generic": "Dextromethorphan",
+  "form": "Syrup",
+  "strength": "10 mg/5 ml",
+  "maker": "Sample Labs",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0105",
+  "name": "Dorinex 30 mg Tablet",
+  "generic": "Ambroxol",
+  "form": "Tablet",
+  "strength": "30 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0106",
+  "name": "Zesatan 2 mg Capsule",
+  "generic": "Loperamide",
+  "form": "Capsule",
+  "strength": "2 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0107",
+  "name": "Noritrel 50 mg Tablet",
+  "generic": "Sertraline",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0108",
+  "name": "Guritrel 10 mg Tablet",
+  "generic": "Escitalopram",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0109",
+  "name": "Bobelmid 300 mg Capsule",
+  "generic": "Gabapentin",
+  "form": "Capsule",
+  "strength": "300 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0110",
+  "name": "Domilar 50 mg Capsule",
+  "generic": "Tramadol",
+  "form": "Capsule",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0111",
+  "name": "Pedol 650 mg Tablet",
+  "generic": "Paracetamol",
+  "form": "Tablet",
+  "strength": "650 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0112",
+  "name": "Minovix 200 mg Tablet",
+  "generic": "Ibuprofen",
+  "form": "Tablet",
+  "strength": "200 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0113",
+  "name": "Jomicet 50 mg Gel",
+  "generic": "Diclofenac",
+  "form": "Gel",
+  "strength": "50 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "30 g"
+ },
+ {
+  "id": "M0114",
+  "name": "Kazen 100 mg Tablet",
+  "generic": "Aceclofenac",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0115",
+  "name": "Cysatan 250 mg Capsule",
+  "generic": "Amoxicillin",
+  "form": "Capsule",
+  "strength": "250 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0116",
+  "name": "Ulminex 500 mg Tablet",
+  "generic": "Azithromycin",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0117",
+  "name": "Rudol 200 mg Tablet",
+  "generic": "Cefixime",
+  "form": "Tablet",
+  "strength": "200 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0118",
+  "name": "Cycet 250 mg Tablet",
+  "generic": "Ciprofloxacin",
+  "form": "Tablet",
+  "strength": "250 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0119",
+  "name": "Zeximax 100 mg Capsule",
+  "generic": "Doxycycline",
+  "form": "Capsule",
+  "strength": "100 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0120",
+  "name": "Faduova 400 mg Tablet",
+  "generic": "Metronidazole",
+  "form": "Tablet",
+  "strength": "400 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0121",
+  "name": "Zetrel 10 mg Syrup",
+  "generic": "Cetirizine",
+  "form": "Syrup",
+  "strength": "10 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0122",
+  "name": "Sidol 5 mg Tablet",
+  "generic": "Levocetirizine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0123",
+  "name": "Ruxiquil 180 mg Tablet",
+  "generic": "Fexofenadine",
+  "form": "Tablet",
+  "strength": "180 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0124",
+  "name": "Lonotrel 4 mg Tablet",
+  "generic": "Montelukast",
+  "form": "Tablet",
+  "strength": "4 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0125",
+  "name": "Lonozen 20 mg Tablet",
+  "generic": "Pantoprazole",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0126",
+  "name": "Zedelvix 20 mg Capsule",
+  "generic": "Omeprazole",
+  "form": "Capsule",
+  "strength": "20 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0127",
+  "name": "Dotormax 20 mg Tablet",
+  "generic": "Rabeprazole",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0128",
+  "name": "Doquacet 150 mg Tablet",
+  "generic": "Ranitidine",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0129",
+  "name": "Cydudol 10 mg Suspension",
+  "generic": "Domperidone",
+  "form": "Suspension",
+  "strength": "10 mg",
+  "maker": "Demo Pharma",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0130",
+  "name": "Boratan 4 mg Tablet",
+  "generic": "Ondansetron",
+  "form": "Tablet",
+  "strength": "4 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0131",
+  "name": "Silodol 500 mg Tablet",
+  "generic": "Metformin",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0132",
+  "name": "Minomax 1 mg Tablet",
+  "generic": "Glimepiride",
+  "form": "Tablet",
+  "strength": "1 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0133",
+  "name": "Jotan 100 mg Tablet",
+  "generic": "Sitagliptin",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0134",
+  "name": "Tritorzen 5 mg Tablet",
+  "generic": "Amlodipine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0135",
+  "name": "Docet 80 mg Tablet",
+  "generic": "Telmisartan",
+  "form": "Tablet",
+  "strength": "80 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0136",
+  "name": "Loriquil 50 mg Tablet",
+  "generic": "Losartan",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0137",
+  "name": "Quilar 50 mg Tablet",
+  "generic": "Atenolol",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0138",
+  "name": "Valomid 50 mg Tablet",
+  "generic": "Metoprolol",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0139",
+  "name": "Pebelnex 20 mg Tablet",
+  "generic": "Atorvastatin",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0140",
+  "name": "Famiova 10 mg Tablet",
+  "generic": "Rosuvastatin",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0141",
+  "name": "Docorlar 75 mg Tablet",
+  "generic": "Clopidogrel",
+  "form": "Tablet",
+  "strength": "75 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0142",
+  "name": "Boxilar 150 mg Tablet",
+  "generic": "Aspirin",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0143",
+  "name": "Gular 50 mcg Tablet",
+  "generic": "Levothyroxine",
+  "form": "Tablet",
+  "strength": "50 mcg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0144",
+  "name": "Pedeltrel 5 mg Tablet",
+  "generic": "Prednisolone",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0145",
+  "name": "Lomid 2 mg Tablet",
+  "generic": "Salbutamol",
+  "form": "Tablet",
+  "strength": "2 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0146",
+  "name": "Mizen 60000 IU Capsule",
+  "generic": "Vitamin D3",
+  "form": "Capsule",
+  "strength": "60000 IU",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0147",
+  "name": "Gurex 500 mg Tablet",
+  "generic": "Calcium Carbonate",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0148",
+  "name": "Varitan 100 mg Tablet",
+  "generic": "Ferrous Ascorbate",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0149",
+  "name": "Rumimid 5 mg Tablet",
+  "generic": "Folic Acid",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0150",
+  "name": "Vacorrex 1500 mcg Tablet",
+  "generic": "Methylcobalamin",
+  "form": "Tablet",
+  "strength": "1500 mcg",
+  "maker": "Example Healthcare",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0151",
+  "name": "Mitan Syrup",
+  "generic": "Multivitamin",
+  "form": "Syrup",
+  "strength": "",
+  "maker": "Mock Lifesciences",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0152",
+  "name": "Vatorquil 21 g Sachet",
+  "generic": "Oral Rehydration Salts",
+  "form": "Sachet",
+  "strength": "21 g",
+  "maker": "Fictional Biotech",
+  "pack": "1x1"
+ },
+ {
+  "id": "M0153",
+  "name": "Expin 1% Cream",
+  "generic": "Clotrimazole",
+  "form": "Cream",
+  "strength": "1%",
+  "maker": "Mock Lifesciences",
+  "pack": "30 g"
+ },
+ {
+  "id": "M0154",
+  "name": "Exsadol 2% Ointment",
+  "generic": "Mupirocin",
+  "form": "Ointment",
+  "strength": "2%",
+  "maker": "Mock Lifesciences",
+  "pack": "5 g"
+ },
+ {
+  "id": "M0155",
+  "name": "Zeloova 0.1% Cream",
+  "generic": "Betamethasone",
+  "form": "Cream",
+  "strength": "0.1%",
+  "maker": "Sample Labs",
+  "pack": "30 g"
+ },
+ {
+  "id": "M0156",
+  "name": "Gusanex 150 mg Tablet",
+  "generic": "Fluconazole",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0157",
+  "name": "Exnotrel 400 mg Suspension",
+  "generic": "Albendazole",
+  "form": "Suspension",
+  "strength": "400 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0158",
+  "name": "Exquanex 12 mg Tablet",
+  "generic": "Ivermectin",
+  "form": "Tablet",
+  "strength": "12 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0159",
+  "name": "Exdelzole 10 mg/5 ml Syrup",
+  "generic": "Dextromethorphan",
+  "form": "Syrup",
+  "strength": "10 mg/5 ml",
+  "maker": "Demo Pharma",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0160",
+  "name": "Cylolar 30 mg Tablet",
+  "generic": "Ambroxol",
+  "form": "Tablet",
+  "strength": "30 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0161",
+  "name": "Uldol 2 mg Capsule",
+  "generic": "Loperamide",
+  "form": "Capsule",
+  "strength": "2 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0162",
+  "name": "Helpin 50 mg Tablet",
+  "generic": "Sertraline",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0163",
+  "name": "Gudelvix 10 mg Tablet",
+  "generic": "Escitalopram",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0164",
+  "name": "Sitormax 300 mg Capsule",
+  "generic": "Gabapentin",
+  "form": "Capsule",
+  "strength": "300 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0165",
+  "name": "Zemirex 50 mg Capsule",
+  "generic": "Tramadol",
+  "form": "Capsule",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0166",
+  "name": "Dotorcet 650 mg Tablet",
+  "generic": "Paracetamol",
+  "form": "Tablet",
+  "strength": "650 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0167",
+  "name": "Bopin 400 mg Tablet",
+  "generic": "Ibuprofen",
+  "form": "Tablet",
+  "strength": "400 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0168",
+  "name": "Guquazen 100 mg Gel",
+  "generic": "Diclofenac",
+  "form": "Gel",
+  "strength": "100 mg",
+  "maker": "Sample Labs",
+  "pack": "30 g"
+ },
+ {
+  "id": "M0169",
+  "name": "Ulvix 100 mg Tablet",
+  "generic": "Aceclofenac",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0170",
+  "name": "Lolar 500 mg Syrup",
+  "generic": "Amoxicillin",
+  "form": "Syrup",
+  "strength": "500 mg",
+  "maker": "Example Healthcare",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0171",
+  "name": "Guphavix 250 mg Tablet",
+  "generic": "Azithromycin",
+  "form": "Tablet",
+  "strength": "250 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0172",
+  "name": "Cydelmax 200 mg Syrup",
+  "generic": "Cefixime",
+  "form": "Syrup",
+  "strength": "200 mg",
+  "maker": "Example Healthcare",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0173",
+  "name": "Fazen 250 mg Tablet",
+  "generic": "Ciprofloxacin",
+  "form": "Tablet",
+  "strength": "250 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0174",
+  "name": "Lozen 100 mg Capsule",
+  "generic": "Doxycycline",
+  "form": "Capsule",
+  "strength": "100 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0175",
+  "name": "Ulova 200 mg Tablet",
+  "generic": "Metronidazole",
+  "form": "Tablet",
+  "strength": "200 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0176",
+  "name": "Trimipin 5 mg Tablet",
+  "generic": "Cetirizine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0177",
+  "name": "Dosarex 5 mg Tablet",
+  "generic": "Levocetirizine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0178",
+  "name": "Helquil 180 mg Tablet",
+  "generic": "Fexofenadine",
+  "form": "Tablet",
+  "strength": "180 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0179",
+  "name": "Tricet 4 mg Tablet",
+  "generic": "Montelukast",
+  "form": "Tablet",
+  "strength": "4 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0180",
+  "name": "Fasavix 20 mg Tablet",
+  "generic": "Pantoprazole",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0181",
+  "name": "Nozole 20 mg Capsule",
+  "generic": "Omeprazole",
+  "form": "Capsule",
+  "strength": "20 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0182",
+  "name": "Mirazen 20 mg Tablet",
+  "generic": "Rabeprazole",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0183",
+  "name": "Lotan 150 mg Tablet",
+  "generic": "Ranitidine",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0184",
+  "name": "Petormid 10 mg Suspension",
+  "generic": "Domperidone",
+  "form": "Suspension",
+  "strength": "10 mg",
+  "maker": "Fictional Biotech",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0185",
+  "name": "Quiritrel 4 mg Tablet",
+  "generic": "Ondansetron",
+  "form": "Tablet",
+  "strength": "4 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0186",
+  "name": "Lodelquil 1000 mg Tablet",
+  "generic": "Metformin",
+  "form": "Tablet",
+  "strength": "1000 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0187",
+  "name": "Kamidol 1 mg Tablet",
+  "generic": "Glimepiride",
+  "form": "Tablet",
+  "strength": "1 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0188",
+  "name": "Sirex 100 mg Tablet",
+  "generic": "Sitagliptin",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0189",
+  "name": "Donex 5 mg Tablet",
+  "generic": "Amlodipine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0190",
+  "name": "Ulzole 80 mg Tablet",
+  "generic": "Telmisartan",
+  "form": "Tablet",
+  "strength": "80 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0191",
+  "name": "Heltan 25 mg Tablet",
+  "generic": "Losartan",
+  "form": "Tablet",
+  "strength": "25 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0192",
+  "name": "Faxitan 50 mg Tablet",
+  "generic": "Atenolol",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0193",
+  "name": "Botorzole 25 mg Tablet",
+  "generic": "Metoprolol",
+  "form": "Tablet",
+  "strength": "25 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0194",
+  "name": "Gucorvix 20 mg Tablet",
+  "generic": "Atorvastatin",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0195",
+  "name": "Jodudol 10 mg Tablet",
+  "generic": "Rosuvastatin",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0196",
+  "name": "Helnorex 75 mg Tablet",
+  "generic": "Clopidogrel",
+  "form": "Tablet",
+  "strength": "75 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0197",
+  "name": "Katorpin 150 mg Tablet",
+  "generic": "Aspirin",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0198",
+  "name": "Pezen 100 mcg Tablet",
+  "generic": "Levothyroxine",
+  "form": "Tablet",
+  "strength": "100 mcg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0199",
+  "name": "Ulmax 5 mg Tablet",
+  "generic": "Prednisolone",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0200",
+  "name": "Tripin 100 mcg Tablet",
+  "generic": "Salbutamol",
+  "form": "Tablet",
+  "strength": "100 mcg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0201",
+  "name": "Gunonex 60000 IU Capsule",
+  "generic": "Vitamin D3",
+  "form": "Capsule",
+  "strength": "60000 IU",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0202",
+  "name": "Pesavix 500 mg Tablet",
+  "generic": "Calcium Carbonate",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0203",
+  "name": "Triphazole 100 mg Tablet",
+  "generic": "Ferrous Ascorbate",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0204",
+  "name": "Micorcet 5 mg Tablet",
+  "generic": "Folic Acid",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0205",
+  "name": "Cyrinex 500 mcg Tablet",
+  "generic": "Methylcobalamin",
+  "form": "Tablet",
+  "strength": "500 mcg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0206",
+  "name": "Triquatrel Capsule",
+  "generic": "Multivitamin",
+  "form": "Capsule",
+  "strength": "",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0207",
+  "name": "Dosamax 21 g Sachet",
+  "generic": "Oral Rehydration Salts",
+  "form": "Sachet",
+  "strength": "21 g",
+  "maker": "Placeholder Remedies",
+  "pack": "1x1"
+ },
+ {
+  "id": "M0208",
+  "name": "Simipin 1% Cream",
+  "generic": "Clotrimazole",
+  "form": "Cream",
+  "strength": "1%",
+  "maker": "Demo Pharma",
+  "pack": "15 g"
+ },
+ {
+  "id": "M0209",
+  "name": "Helcorpin 2% Ointment",
+  "generic": "Mupirocin",
+  "form": "Ointment",
+  "strength": "2%",
+  "maker": "Example Healthcare",
+  "pack": "5 g"
+ },
+ {
+  "id": "M0210",
+  "name": "Simivix 0.1% Cream",
+  "generic": "Betamethasone",
+  "form": "Cream",
+  "strength": "0.1%",
+  "maker": "Demo Pharma",
+  "pack": "30 g"
+ },
+ {
+  "id": "M0211",
+  "name": "Ulbeltan 150 mg Tablet",
+  "generic": "Fluconazole",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0212",
+  "name": "Bozole 400 mg Tablet",
+  "generic": "Albendazole",
+  "form": "Tablet",
+  "strength": "400 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0213",
+  "name": "Ultorpin 12 mg Tablet",
+  "generic": "Ivermectin",
+  "form": "Tablet",
+  "strength": "12 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0214",
+  "name": "Josazen 10 mg/5 ml Syrup",
+  "generic": "Dextromethorphan",
+  "form": "Syrup",
+  "strength": "10 mg/5 ml",
+  "maker": "Placeholder Remedies",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0215",
+  "name": "Exzen 30 mg Tablet",
+  "generic": "Ambroxol",
+  "form": "Tablet",
+  "strength": "30 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0216",
+  "name": "Ullodol 2 mg Capsule",
+  "generic": "Loperamide",
+  "form": "Capsule",
+  "strength": "2 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0217",
+  "name": "Periova 50 mg Tablet",
+  "generic": "Sertraline",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0218",
+  "name": "Quiquacet 10 mg Tablet",
+  "generic": "Escitalopram",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0219",
+  "name": "Gudelpin 300 mg Capsule",
+  "generic": "Gabapentin",
+  "form": "Capsule",
+  "strength": "300 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0220",
+  "name": "Fadelnex 50 mg Capsule",
+  "generic": "Tramadol",
+  "form": "Capsule",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0221",
+  "name": "Exphamid 650 mg Tablet",
+  "generic": "Paracetamol",
+  "form": "Tablet",
+  "strength": "650 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0222",
+  "name": "Guratan 200 mg Tablet",
+  "generic": "Ibuprofen",
+  "form": "Tablet",
+  "strength": "200 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0223",
+  "name": "Lodol 50 mg Tablet",
+  "generic": "Diclofenac",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0224",
+  "name": "Quiquamid 100 mg Tablet",
+  "generic": "Aceclofenac",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0225",
+  "name": "Vaquazen 250 mg Capsule",
+  "generic": "Amoxicillin",
+  "form": "Capsule",
+  "strength": "250 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0226",
+  "name": "Fadutan 250 mg Tablet",
+  "generic": "Azithromycin",
+  "form": "Tablet",
+  "strength": "250 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0227",
+  "name": "Kaphapin 200 mg Syrup",
+  "generic": "Cefixime",
+  "form": "Syrup",
+  "strength": "200 mg",
+  "maker": "Example Healthcare",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0228",
+  "name": "Exzole 250 mg Tablet",
+  "generic": "Ciprofloxacin",
+  "form": "Tablet",
+  "strength": "250 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0229",
+  "name": "Dodol 100 mg Capsule",
+  "generic": "Doxycycline",
+  "form": "Capsule",
+  "strength": "100 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0230",
+  "name": "Varaquil 200 mg Tablet",
+  "generic": "Metronidazole",
+  "form": "Tablet",
+  "strength": "200 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0231",
+  "name": "Jovix 10 mg Syrup",
+  "generic": "Cetirizine",
+  "form": "Syrup",
+  "strength": "10 mg",
+  "maker": "Demo Pharma",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0232",
+  "name": "Ulxizen 5 mg Tablet",
+  "generic": "Levocetirizine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0233",
+  "name": "Trivix 180 mg Tablet",
+  "generic": "Fexofenadine",
+  "form": "Tablet",
+  "strength": "180 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0234",
+  "name": "Miventrel 10 mg Tablet",
+  "generic": "Montelukast",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0235",
+  "name": "Rutormid 20 mg Tablet",
+  "generic": "Pantoprazole",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0236",
+  "name": "Guvencet 20 mg Capsule",
+  "generic": "Omeprazole",
+  "form": "Capsule",
+  "strength": "20 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0237",
+  "name": "Ulximid 20 mg Tablet",
+  "generic": "Rabeprazole",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0238",
+  "name": "Exlozole 150 mg Tablet",
+  "generic": "Ranitidine",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0239",
+  "name": "Quitrel 10 mg Tablet",
+  "generic": "Domperidone",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0240",
+  "name": "Jotrel 8 mg Tablet",
+  "generic": "Ondansetron",
+  "form": "Tablet",
+  "strength": "8 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0241",
+  "name": "Helximax 500 mg Tablet",
+  "generic": "Metformin",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0242",
+  "name": "Sicormax 1 mg Tablet",
+  "generic": "Glimepiride",
+  "form": "Tablet",
+  "strength": "1 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0243",
+  "name": "Quimimax 100 mg Tablet",
+  "generic": "Sitagliptin",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0244",
+  "name": "Trirex 5 mg Tablet",
+  "generic": "Amlodipine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0245",
+  "name": "Loova 40 mg Tablet",
+  "generic": "Telmisartan",
+  "form": "Tablet",
+  "strength": "40 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0246",
+  "name": "Exquamax 50 mg Tablet",
+  "generic": "Losartan",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0247",
+  "name": "Cytornex 50 mg Tablet",
+  "generic": "Atenolol",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0248",
+  "name": "Trisadol 50 mg Tablet",
+  "generic": "Metoprolol",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0249",
+  "name": "Quiratan 10 mg Tablet",
+  "generic": "Atorvastatin",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0250",
+  "name": "Zerimax 10 mg Tablet",
+  "generic": "Rosuvastatin",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0251",
+  "name": "Joxiquil 75 mg Tablet",
+  "generic": "Clopidogrel",
+  "form": "Tablet",
+  "strength": "75 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0252",
+  "name": "Lozole 150 mg Tablet",
+  "generic": "Aspirin",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0253",
+  "name": "Vatorzole 25 mcg Tablet",
+  "generic": "Levothyroxine",
+  "form": "Tablet",
+  "strength": "25 mcg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0254",
+  "name": "Siratrel 5 mg Tablet",
+  "generic": "Prednisolone",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0255",
+  "name": "Ulquatrel 2 mg Tablet",
+  "generic": "Salbutamol",
+  "form": "Tablet",
+  "strength": "2 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0256",
+  "name": "Doxidol 60000 IU Capsule",
+  "generic": "Vitamin D3",
+  "form": "Capsule",
+  "strength": "60000 IU",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0257",
+  "name": "Vaova 500 mg Tablet",
+  "generic": "Calcium Carbonate",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0258",
+  "name": "Rutordol 100 mg Tablet",
+  "generic": "Ferrous Ascorbate",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0259",
+  "name": "Triraova 5 mg Tablet",
+  "generic": "Folic Acid",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0260",
+  "name": "Ulnodol 1500 mcg Tablet",
+  "generic": "Methylcobalamin",
+  "form": "Tablet",
+  "strength": "1500 mcg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0261",
+  "name": "Extorquil Syrup",
+  "generic": "Multivitamin",
+  "form": "Syrup",
+  "strength": "",
+  "maker": "Mock Lifesciences",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0262",
+  "name": "Exrinex 21 g Sachet",
+  "generic": "Oral Rehydration Salts",
+  "form": "Sachet",
+  "strength": "21 g",
+  "maker": "Mock Lifesciences",
+  "pack": "1x1"
+ },
+ {
+  "id": "M0263",
+  "name": "Peraquil 1% Cream",
+  "generic": "Clotrimazole",
+  "form": "Cream",
+  "strength": "1%",
+  "maker": "Fictional Biotech",
+  "pack": "15 g"
+ },
+ {
+  "id": "M0264",
+  "name": "Pesapin 2% Ointment",
+  "generic": "Mupirocin",
+  "form": "Ointment",
+  "strength": "2%",
+  "maker": "Demo Pharma",
+  "pack": "5 g"
+ },
+ {
+  "id": "M0265",
+  "name": "Mitrel 0.1% Cream",
+  "generic": "Betamethasone",
+  "form": "Cream",
+  "strength": "0.1%",
+  "maker": "Placeholder Remedies",
+  "pack": "30 g"
+ },
+ {
+  "id": "M0266",
+  "name": "Exquil 150 mg Tablet",
+  "generic": "Fluconazole",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0267",
+  "name": "Joventrel 400 mg Tablet",
+  "generic": "Albendazole",
+  "form": "Tablet",
+  "strength": "400 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0268",
+  "name": "Quibelzen 12 mg Tablet",
+  "generic": "Ivermectin",
+  "form": "Tablet",
+  "strength": "12 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0269",
+  "name": "Siradol 10 mg/5 ml Syrup",
+  "generic": "Dextromethorphan",
+  "form": "Syrup",
+  "strength": "10 mg/5 ml",
+  "maker": "Demo Pharma",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0270",
+  "name": "Runoquil 30 mg Syrup",
+  "generic": "Ambroxol",
+  "form": "Syrup",
+  "strength": "30 mg",
+  "maker": "Example Healthcare",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0271",
+  "name": "Helzole 2 mg Capsule",
+  "generic": "Loperamide",
+  "form": "Capsule",
+  "strength": "2 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0272",
+  "name": "Zepharex 50 mg Tablet",
+  "generic": "Sertraline",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0273",
+  "name": "Noxinex 10 mg Tablet",
+  "generic": "Escitalopram",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0274",
+  "name": "Vavix 300 mg Capsule",
+  "generic": "Gabapentin",
+  "form": "Capsule",
+  "strength": "300 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0275",
+  "name": "Zemitan 50 mg Capsule",
+  "generic": "Tramadol",
+  "form": "Capsule",
+  "strength": "50 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0276",
+  "name": "Ulquil 500 mg Suspension",
+  "generic": "Paracetamol",
+  "form": "Suspension",
+  "strength": "500 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0277",
+  "name": "Sidelmax 400 mg Tablet",
+  "generic": "Ibuprofen",
+  "form": "Tablet",
+  "strength": "400 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0278",
+  "name": "Lobelova 50 mg Tablet",
+  "generic": "Diclofenac",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0279",
+  "name": "Cyquil 100 mg Tablet",
+  "generic": "Aceclofenac",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0280",
+  "name": "Farex 500 mg Capsule",
+  "generic": "Amoxicillin",
+  "form": "Capsule",
+  "strength": "500 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0281",
+  "name": "Trizole 250 mg Syrup",
+  "generic": "Azithromycin",
+  "form": "Syrup",
+  "strength": "250 mg",
+  "maker": "Example Healthcare",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0282",
+  "name": "Trinotan 200 mg Syrup",
+  "generic": "Cefixime",
+  "form": "Syrup",
+  "strength": "200 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0283",
+  "name": "Rusamax 250 mg Tablet",
+  "generic": "Ciprofloxacin",
+  "form": "Tablet",
+  "strength": "250 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0284",
+  "name": "Pecet 100 mg Capsule",
+  "generic": "Doxycycline",
+  "form": "Capsule",
+  "strength": "100 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0285",
+  "name": "Kapin 200 mg Tablet",
+  "generic": "Metronidazole",
+  "form": "Tablet",
+  "strength": "200 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0286",
+  "name": "Mimipin 5 mg Syrup",
+  "generic": "Cetirizine",
+  "form": "Syrup",
+  "strength": "5 mg",
+  "maker": "Example Healthcare",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0287",
+  "name": "Trimiova 5 mg Tablet",
+  "generic": "Levocetirizine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0288",
+  "name": "Pemid 180 mg Tablet",
+  "generic": "Fexofenadine",
+  "form": "Tablet",
+  "strength": "180 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0289",
+  "name": "Jocorcet 10 mg Tablet",
+  "generic": "Montelukast",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0290",
+  "name": "Bozen 40 mg Tablet",
+  "generic": "Pantoprazole",
+  "form": "Tablet",
+  "strength": "40 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0291",
+  "name": "Gutorzole 20 mg Capsule",
+  "generic": "Omeprazole",
+  "form": "Capsule",
+  "strength": "20 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0292",
+  "name": "Varimax 20 mg Tablet",
+  "generic": "Rabeprazole",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0293",
+  "name": "Siloquil 150 mg Tablet",
+  "generic": "Ranitidine",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0294",
+  "name": "Quinotan 10 mg Suspension",
+  "generic": "Domperidone",
+  "form": "Suspension",
+  "strength": "10 mg",
+  "maker": "Demo Pharma",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0295",
+  "name": "Vaduzole 4 mg Tablet",
+  "generic": "Ondansetron",
+  "form": "Tablet",
+  "strength": "4 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0296",
+  "name": "Varatrel 1000 mg Tablet",
+  "generic": "Metformin",
+  "form": "Tablet",
+  "strength": "1000 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0297",
+  "name": "Exmax 1 mg Tablet",
+  "generic": "Glimepiride",
+  "form": "Tablet",
+  "strength": "1 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0298",
+  "name": "Joquatan 50 mg Tablet",
+  "generic": "Sitagliptin",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0299",
+  "name": "Botorvix 5 mg Tablet",
+  "generic": "Amlodipine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0300",
+  "name": "Uldumax 40 mg Tablet",
+  "generic": "Telmisartan",
+  "form": "Tablet",
+  "strength": "40 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0301",
+  "name": "Perex 25 mg Tablet",
+  "generic": "Losartan",
+  "form": "Tablet",
+  "strength": "25 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0302",
+  "name": "Trixiquil 50 mg Tablet",
+  "generic": "Atenolol",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0303",
+  "name": "Trinozole 25 mg Tablet",
+  "generic": "Metoprolol",
+  "form": "Tablet",
+  "strength": "25 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0304",
+  "name": "Sivix 10 mg Tablet",
+  "generic": "Atorvastatin",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0305",
+  "name": "Cyxitrel 10 mg Tablet",
+  "generic": "Rosuvastatin",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0306",
+  "name": "Tririzen 75 mg Tablet",
+  "generic": "Clopidogrel",
+  "form": "Tablet",
+  "strength": "75 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0307",
+  "name": "Fatan 150 mg Tablet",
+  "generic": "Aspirin",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0308",
+  "name": "Kasavix 50 mcg Tablet",
+  "generic": "Levothyroxine",
+  "form": "Tablet",
+  "strength": "50 mcg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0309",
+  "name": "Nosaquil 5 mg Tablet",
+  "generic": "Prednisolone",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0310",
+  "name": "Zecorova 2 mg Tablet",
+  "generic": "Salbutamol",
+  "form": "Tablet",
+  "strength": "2 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0311",
+  "name": "Cyratan 60000 IU Capsule",
+  "generic": "Vitamin D3",
+  "form": "Capsule",
+  "strength": "60000 IU",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0312",
+  "name": "Dozole 500 mg Tablet",
+  "generic": "Calcium Carbonate",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0313",
+  "name": "Jozen 100 mg Tablet",
+  "generic": "Ferrous Ascorbate",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0314",
+  "name": "Quiralar 5 mg Tablet",
+  "generic": "Folic Acid",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0315",
+  "name": "Ruloova 1500 mcg Tablet",
+  "generic": "Methylcobalamin",
+  "form": "Tablet",
+  "strength": "1500 mcg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0316",
+  "name": "Quixizole Capsule",
+  "generic": "Multivitamin",
+  "form": "Capsule",
+  "strength": "",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0317",
+  "name": "Quiricet 21 g Sachet",
+  "generic": "Oral Rehydration Salts",
+  "form": "Sachet",
+  "strength": "21 g",
+  "maker": "Example Healthcare",
+  "pack": "1x1"
+ },
+ {
+  "id": "M0318",
+  "name": "Botan 1% Cream",
+  "generic": "Clotrimazole",
+  "form": "Cream",
+  "strength": "1%",
+  "maker": "Fictional Biotech",
+  "pack": "15 g"
+ },
+ {
+  "id": "M0319",
+  "name": "Guriquil 2% Ointment",
+  "generic": "Mupirocin",
+  "form": "Ointment",
+  "strength": "2%",
+  "maker": "Example Healthcare",
+  "pack": "5 g"
+ },
+ {
+  "id": "M0320",
+  "name": "Extrel 0.1% Cream",
+  "generic": "Betamethasone",
+  "form": "Cream",
+  "strength": "0.1%",
+  "maker": "Placeholder Remedies",
+  "pack": "30 g"
+ },
+ {
+  "id": "M0321",
+  "name": "Nonomax 150 mg Tablet",
+  "generic": "Fluconazole",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0322",
+  "name": "Helbeldol 400 mg Suspension",
+  "generic": "Albendazole",
+  "form": "Suspension",
+  "strength": "400 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0323",
+  "name": "Triphamid 12 mg Tablet",
+  "generic": "Ivermectin",
+  "form": "Tablet",
+  "strength": "12 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0324",
+  "name": "Kabelzen 10 mg/5 ml Syrup",
+  "generic": "Dextromethorphan",
+  "form": "Syrup",
+  "strength": "10 mg/5 ml",
+  "maker": "Sample Labs",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0325",
+  "name": "Kalar 30 mg Tablet",
+  "generic": "Ambroxol",
+  "form": "Tablet",
+  "strength": "30 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0326",
+  "name": "Cyduova 2 mg Capsule",
+  "generic": "Loperamide",
+  "form": "Capsule",
+  "strength": "2 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0327",
+  "name": "Notan 50 mg Tablet",
+  "generic": "Sertraline",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0328",
+  "name": "Helrex 10 mg Tablet",
+  "generic": "Escitalopram",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0329",
+  "name": "Quinex 300 mg Capsule",
+  "generic": "Gabapentin",
+  "form": "Capsule",
+  "strength": "300 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0330",
+  "name": "Zetan 50 mg Capsule",
+  "generic": "Tramadol",
+  "form": "Capsule",
+  "strength": "50 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0331",
+  "name": "Helquanex 500 mg Tablet",
+  "generic": "Paracetamol",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0332",
+  "name": "Zedutan 200 mg Tablet",
+  "generic": "Ibuprofen",
+  "form": "Tablet",
+  "strength": "200 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0333",
+  "name": "Sitordol 100 mg Tablet",
+  "generic": "Diclofenac",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0334",
+  "name": "Cysaquil 100 mg Tablet",
+  "generic": "Aceclofenac",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0335",
+  "name": "Ulxinex 250 mg Capsule",
+  "generic": "Amoxicillin",
+  "form": "Capsule",
+  "strength": "250 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0336",
+  "name": "Mimax 250 mg Tablet",
+  "generic": "Azithromycin",
+  "form": "Tablet",
+  "strength": "250 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0337",
+  "name": "Faritrel 200 mg Syrup",
+  "generic": "Cefixime",
+  "form": "Syrup",
+  "strength": "200 mg",
+  "maker": "Example Healthcare",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0338",
+  "name": "Vaphapin 500 mg Tablet",
+  "generic": "Ciprofloxacin",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0339",
+  "name": "Uldelquil 100 mg Capsule",
+  "generic": "Doxycycline",
+  "form": "Capsule",
+  "strength": "100 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0340",
+  "name": "Borimid 400 mg Tablet",
+  "generic": "Metronidazole",
+  "form": "Tablet",
+  "strength": "400 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0341",
+  "name": "Helxizole 5 mg Tablet",
+  "generic": "Cetirizine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0342",
+  "name": "Ulbelcet 5 mg Tablet",
+  "generic": "Levocetirizine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0343",
+  "name": "Sivenlar 120 mg Tablet",
+  "generic": "Fexofenadine",
+  "form": "Tablet",
+  "strength": "120 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0344",
+  "name": "Gumicet 4 mg Tablet",
+  "generic": "Montelukast",
+  "form": "Tablet",
+  "strength": "4 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0345",
+  "name": "Mirex 40 mg Tablet",
+  "generic": "Pantoprazole",
+  "form": "Tablet",
+  "strength": "40 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0346",
+  "name": "Faova 20 mg Capsule",
+  "generic": "Omeprazole",
+  "form": "Capsule",
+  "strength": "20 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0347",
+  "name": "Famax 20 mg Tablet",
+  "generic": "Rabeprazole",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0348",
+  "name": "Zenex 150 mg Tablet",
+  "generic": "Ranitidine",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0349",
+  "name": "Ruphamax 10 mg Suspension",
+  "generic": "Domperidone",
+  "form": "Suspension",
+  "strength": "10 mg",
+  "maker": "Example Healthcare",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0350",
+  "name": "Pedutrel 4 mg Tablet",
+  "generic": "Ondansetron",
+  "form": "Tablet",
+  "strength": "4 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0351",
+  "name": "Lotrel 500 mg Tablet",
+  "generic": "Metformin",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0352",
+  "name": "Norazole 2 mg Tablet",
+  "generic": "Glimepiride",
+  "form": "Tablet",
+  "strength": "2 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0353",
+  "name": "Bovix 100 mg Tablet",
+  "generic": "Sitagliptin",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0354",
+  "name": "Quizole 5 mg Tablet",
+  "generic": "Amlodipine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0355",
+  "name": "Cycorquil 80 mg Tablet",
+  "generic": "Telmisartan",
+  "form": "Tablet",
+  "strength": "80 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0356",
+  "name": "Quimid 25 mg Tablet",
+  "generic": "Losartan",
+  "form": "Tablet",
+  "strength": "25 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0357",
+  "name": "Ulvenmax 50 mg Tablet",
+  "generic": "Atenolol",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0358",
+  "name": "Miquamax 50 mg Tablet",
+  "generic": "Metoprolol",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0359",
+  "name": "Dobelrex 20 mg Tablet",
+  "generic": "Atorvastatin",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0360",
+  "name": "Cyzole 10 mg Tablet",
+  "generic": "Rosuvastatin",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0361",
+  "name": "Pedupin 75 mg Tablet",
+  "generic": "Clopidogrel",
+  "form": "Tablet",
+  "strength": "75 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0362",
+  "name": "Ulriova 150 mg Tablet",
+  "generic": "Aspirin",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0363",
+  "name": "Lonorex 25 mcg Tablet",
+  "generic": "Levothyroxine",
+  "form": "Tablet",
+  "strength": "25 mcg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0364",
+  "name": "Fatrel 5 mg Tablet",
+  "generic": "Prednisolone",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0365",
+  "name": "Bolozole 2 mg Tablet",
+  "generic": "Salbutamol",
+  "form": "Tablet",
+  "strength": "2 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0366",
+  "name": "Fanozole 60000 IU Capsule",
+  "generic": "Vitamin D3",
+  "form": "Capsule",
+  "strength": "60000 IU",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0367",
+  "name": "Zerarex 500 mg Tablet",
+  "generic": "Calcium Carbonate",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0368",
+  "name": "Nodurex 100 mg Tablet",
+  "generic": "Ferrous Ascorbate",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0369",
+  "name": "Zeventrel 5 mg Tablet",
+  "generic": "Folic Acid",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0370",
+  "name": "Quivix 1500 mcg Tablet",
+  "generic": "Methylcobalamin",
+  "form": "Tablet",
+  "strength": "1500 mcg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0371",
+  "name": "Kamilar Syrup",
+  "generic": "Multivitamin",
+  "form": "Syrup",
+  "strength": "",
+  "maker": "Example Healthcare",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0372",
+  "name": "Botornex 21 g Sachet",
+  "generic": "Oral Rehydration Salts",
+  "form": "Sachet",
+  "strength": "21 g",
+  "maker": "Sample Labs",
+  "pack": "1x1"
+ },
+ {
+  "id": "M0373",
+  "name": "Faquil 1% Cream",
+  "generic": "Clotrimazole",
+  "form": "Cream",
+  "strength": "1%",
+  "maker": "Mock Lifesciences",
+  "pack": "30 g"
+ },
+ {
+  "id": "M0374",
+  "name": "Bovenmid 2% Ointment",
+  "generic": "Mupirocin",
+  "form": "Ointment",
+  "strength": "2%",
+  "maker": "Demo Pharma",
+  "pack": "5 g"
+ },
+ {
+  "id": "M0375",
+  "name": "Excorzole 0.1% Cream",
+  "generic": "Betamethasone",
+  "form": "Cream",
+  "strength": "0.1%",
+  "maker": "Example Healthcare",
+  "pack": "15 g"
+ },
+ {
+  "id": "M0376",
+  "name": "Zetordol 150 mg Tablet",
+  "generic": "Fluconazole",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0377",
+  "name": "Ulsapin 400 mg Tablet",
+  "generic": "Albendazole",
+  "form": "Tablet",
+  "strength": "400 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0378",
+  "name": "Zelar 12 mg Tablet",
+  "generic": "Ivermectin",
+  "form": "Tablet",
+  "strength": "12 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0379",
+  "name": "Jonopin 10 mg/5 ml Syrup",
+  "generic": "Dextromethorphan",
+  "form": "Syrup",
+  "strength": "10 mg/5 ml",
+  "maker": "Fictional Biotech",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0380",
+  "name": "Vaxinex 30 mg Syrup",
+  "generic": "Ambroxol",
+  "form": "Syrup",
+  "strength": "30 mg",
+  "maker": "Fictional Biotech",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0381",
+  "name": "Triritrel 2 mg Capsule",
+  "generic": "Loperamide",
+  "form": "Capsule",
+  "strength": "2 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0382",
+  "name": "Helcet 50 mg Tablet",
+  "generic": "Sertraline",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0383",
+  "name": "Vavenova 10 mg Tablet",
+  "generic": "Escitalopram",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0384",
+  "name": "Novix 300 mg Capsule",
+  "generic": "Gabapentin",
+  "form": "Capsule",
+  "strength": "300 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0385",
+  "name": "Petan 50 mg Capsule",
+  "generic": "Tramadol",
+  "form": "Capsule",
+  "strength": "50 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0386",
+  "name": "Penex 500 mg Tablet",
+  "generic": "Paracetamol",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0387",
+  "name": "Joquamid 200 mg Tablet",
+  "generic": "Ibuprofen",
+  "form": "Tablet",
+  "strength": "200 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0388",
+  "name": "Zephazole 100 mg Tablet",
+  "generic": "Diclofenac",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0389",
+  "name": "Bolodol 100 mg Tablet",
+  "generic": "Aceclofenac",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0390",
+  "name": "Quipin 500 mg Capsule",
+  "generic": "Amoxicillin",
+  "form": "Capsule",
+  "strength": "500 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0391",
+  "name": "Lorazen 250 mg Tablet",
+  "generic": "Azithromycin",
+  "form": "Tablet",
+  "strength": "250 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0392",
+  "name": "Cymax 200 mg Syrup",
+  "generic": "Cefixime",
+  "form": "Syrup",
+  "strength": "200 mg",
+  "maker": "Example Healthcare",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0393",
+  "name": "Kadol 250 mg Tablet",
+  "generic": "Ciprofloxacin",
+  "form": "Tablet",
+  "strength": "250 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0394",
+  "name": "Rurex 100 mg Capsule",
+  "generic": "Doxycycline",
+  "form": "Capsule",
+  "strength": "100 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0395",
+  "name": "Quizen 200 mg Tablet",
+  "generic": "Metronidazole",
+  "form": "Tablet",
+  "strength": "200 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0396",
+  "name": "Trivenova 10 mg Tablet",
+  "generic": "Cetirizine",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0397",
+  "name": "Quivenpin 5 mg Tablet",
+  "generic": "Levocetirizine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0398",
+  "name": "Nodutan 120 mg Tablet",
+  "generic": "Fexofenadine",
+  "form": "Tablet",
+  "strength": "120 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0399",
+  "name": "Cybelmax 4 mg Tablet",
+  "generic": "Montelukast",
+  "form": "Tablet",
+  "strength": "4 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0400",
+  "name": "Jonolar 20 mg Tablet",
+  "generic": "Pantoprazole",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0401",
+  "name": "Pevix 20 mg Capsule",
+  "generic": "Omeprazole",
+  "form": "Capsule",
+  "strength": "20 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0402",
+  "name": "Rupharex 20 mg Tablet",
+  "generic": "Rabeprazole",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0403",
+  "name": "Helmicet 150 mg Tablet",
+  "generic": "Ranitidine",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0404",
+  "name": "Quiquazole 10 mg Suspension",
+  "generic": "Domperidone",
+  "form": "Suspension",
+  "strength": "10 mg",
+  "maker": "Fictional Biotech",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0405",
+  "name": "Cyvenpin 8 mg Tablet",
+  "generic": "Ondansetron",
+  "form": "Tablet",
+  "strength": "8 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0406",
+  "name": "Vaphalar 1000 mg Tablet",
+  "generic": "Metformin",
+  "form": "Tablet",
+  "strength": "1000 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0407",
+  "name": "Quitorrex 2 mg Tablet",
+  "generic": "Glimepiride",
+  "form": "Tablet",
+  "strength": "2 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0408",
+  "name": "Trivenrex 50 mg Tablet",
+  "generic": "Sitagliptin",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0409",
+  "name": "Ruxitrel 10 mg Tablet",
+  "generic": "Amlodipine",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0410",
+  "name": "Nopin 80 mg Tablet",
+  "generic": "Telmisartan",
+  "form": "Tablet",
+  "strength": "80 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0411",
+  "name": "Sipin 25 mg Tablet",
+  "generic": "Losartan",
+  "form": "Tablet",
+  "strength": "25 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0412",
+  "name": "Vanex 25 mg Tablet",
+  "generic": "Atenolol",
+  "form": "Tablet",
+  "strength": "25 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0413",
+  "name": "Mimid 50 mg Tablet",
+  "generic": "Metoprolol",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0414",
+  "name": "Pedudol 10 mg Tablet",
+  "generic": "Atorvastatin",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0415",
+  "name": "Sibelova 20 mg Tablet",
+  "generic": "Rosuvastatin",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0416",
+  "name": "Quidunex 75 mg Tablet",
+  "generic": "Clopidogrel",
+  "form": "Tablet",
+  "strength": "75 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0417",
+  "name": "Quimiova 150 mg Tablet",
+  "generic": "Aspirin",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0418",
+  "name": "Quidol 100 mcg Tablet",
+  "generic": "Levothyroxine",
+  "form": "Tablet",
+  "strength": "100 mcg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0419",
+  "name": "Jobeltan 5 mg Tablet",
+  "generic": "Prednisolone",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0420",
+  "name": "Ruzole 100 mcg Tablet",
+  "generic": "Salbutamol",
+  "form": "Tablet",
+  "strength": "100 mcg",
+  "maker": "Example Healthcare",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0421",
+  "name": "Cyrex 60000 IU Capsule",
+  "generic": "Vitamin D3",
+  "form": "Capsule",
+  "strength": "60000 IU",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0422",
+  "name": "Sidutrel 500 mg Tablet",
+  "generic": "Calcium Carbonate",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0423",
+  "name": "Valar 100 mg Tablet",
+  "generic": "Ferrous Ascorbate",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0424",
+  "name": "Tritrel 5 mg Tablet",
+  "generic": "Folic Acid",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0425",
+  "name": "Pelar 500 mcg Tablet",
+  "generic": "Methylcobalamin",
+  "form": "Tablet",
+  "strength": "500 mcg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0426",
+  "name": "Nodelmid Syrup",
+  "generic": "Multivitamin",
+  "form": "Syrup",
+  "strength": "",
+  "maker": "Demo Pharma",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0427",
+  "name": "Triquazen 21 g Sachet",
+  "generic": "Oral Rehydration Salts",
+  "form": "Sachet",
+  "strength": "21 g",
+  "maker": "Sample Labs",
+  "pack": "1x1"
+ },
+ {
+  "id": "M0428",
+  "name": "Jotordol 1% Cream",
+  "generic": "Clotrimazole",
+  "form": "Cream",
+  "strength": "1%",
+  "maker": "Placeholder Remedies",
+  "pack": "30 g"
+ },
+ {
+  "id": "M0429",
+  "name": "Minorex 2% Ointment",
+  "generic": "Mupirocin",
+  "form": "Ointment",
+  "strength": "2%",
+  "maker": "Mock Lifesciences",
+  "pack": "5 g"
+ },
+ {
+  "id": "M0430",
+  "name": "Zesazen 0.1% Cream",
+  "generic": "Betamethasone",
+  "form": "Cream",
+  "strength": "0.1%",
+  "maker": "Mock Lifesciences",
+  "pack": "15 g"
+ },
+ {
+  "id": "M0431",
+  "name": "Bonex 150 mg Tablet",
+  "generic": "Fluconazole",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0432",
+  "name": "Trimiquil 400 mg Suspension",
+  "generic": "Albendazole",
+  "form": "Suspension",
+  "strength": "400 mg",
+  "maker": "Sample Labs",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0433",
+  "name": "Bophazole 12 mg Tablet",
+  "generic": "Ivermectin",
+  "form": "Tablet",
+  "strength": "12 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0434",
+  "name": "Ulquanex 10 mg/5 ml Syrup",
+  "generic": "Dextromethorphan",
+  "form": "Syrup",
+  "strength": "10 mg/5 ml",
+  "maker": "Example Healthcare",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0435",
+  "name": "Losaquil 30 mg Tablet",
+  "generic": "Ambroxol",
+  "form": "Tablet",
+  "strength": "30 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0436",
+  "name": "Joradol 2 mg Capsule",
+  "generic": "Loperamide",
+  "form": "Capsule",
+  "strength": "2 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0437",
+  "name": "Joxivix 50 mg Tablet",
+  "generic": "Sertraline",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0438",
+  "name": "Domizole 10 mg Tablet",
+  "generic": "Escitalopram",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0439",
+  "name": "Quiducet 300 mg Capsule",
+  "generic": "Gabapentin",
+  "form": "Capsule",
+  "strength": "300 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0440",
+  "name": "Uldelvix 50 mg Capsule",
+  "generic": "Tramadol",
+  "form": "Capsule",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0441",
+  "name": "Gurivix 500 mg Suspension",
+  "generic": "Paracetamol",
+  "form": "Suspension",
+  "strength": "500 mg",
+  "maker": "Fictional Biotech",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0442",
+  "name": "Tridelnex 400 mg Tablet",
+  "generic": "Ibuprofen",
+  "form": "Tablet",
+  "strength": "400 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0443",
+  "name": "Dovenmax 50 mg Tablet",
+  "generic": "Diclofenac",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0444",
+  "name": "Jodelcet 100 mg Tablet",
+  "generic": "Aceclofenac",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0445",
+  "name": "Siphazole 500 mg Capsule",
+  "generic": "Amoxicillin",
+  "form": "Capsule",
+  "strength": "500 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0446",
+  "name": "Notorcet 500 mg Syrup",
+  "generic": "Azithromycin",
+  "form": "Syrup",
+  "strength": "500 mg",
+  "maker": "Example Healthcare",
+  "pack": "100 ml"
+ },
+ {
+  "id": "M0447",
+  "name": "Quidudol 200 mg Tablet",
+  "generic": "Cefixime",
+  "form": "Tablet",
+  "strength": "200 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0448",
+  "name": "Lonocet 250 mg Tablet",
+  "generic": "Ciprofloxacin",
+  "form": "Tablet",
+  "strength": "250 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0449",
+  "name": "Penotan 100 mg Capsule",
+  "generic": "Doxycycline",
+  "form": "Capsule",
+  "strength": "100 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0450",
+  "name": "Lorex 200 mg Tablet",
+  "generic": "Metronidazole",
+  "form": "Tablet",
+  "strength": "200 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0451",
+  "name": "Helmiova 5 mg Tablet",
+  "generic": "Cetirizine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0452",
+  "name": "Helrapin 5 mg Tablet",
+  "generic": "Levocetirizine",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0453",
+  "name": "Perapin 120 mg Tablet",
+  "generic": "Fexofenadine",
+  "form": "Tablet",
+  "strength": "120 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0454",
+  "name": "Locorzole 4 mg Tablet",
+  "generic": "Montelukast",
+  "form": "Tablet",
+  "strength": "4 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0455",
+  "name": "Jolopin 40 mg Tablet",
+  "generic": "Pantoprazole",
+  "form": "Tablet",
+  "strength": "40 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0456",
+  "name": "Joduvix 20 mg Capsule",
+  "generic": "Omeprazole",
+  "form": "Capsule",
+  "strength": "20 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0457",
+  "name": "Tritorcet 20 mg Tablet",
+  "generic": "Rabeprazole",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0458",
+  "name": "Lovix 150 mg Tablet",
+  "generic": "Ranitidine",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0459",
+  "name": "Noquil 10 mg Tablet",
+  "generic": "Domperidone",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0460",
+  "name": "Siqualar 8 mg Tablet",
+  "generic": "Ondansetron",
+  "form": "Tablet",
+  "strength": "8 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0461",
+  "name": "Miphavix 500 mg Tablet",
+  "generic": "Metformin",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0462",
+  "name": "Bophaova 1 mg Tablet",
+  "generic": "Glimepiride",
+  "form": "Tablet",
+  "strength": "1 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0463",
+  "name": "Silar 100 mg Tablet",
+  "generic": "Sitagliptin",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0464",
+  "name": "Quidelmid 10 mg Tablet",
+  "generic": "Amlodipine",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0465",
+  "name": "Miphadol 40 mg Tablet",
+  "generic": "Telmisartan",
+  "form": "Tablet",
+  "strength": "40 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0466",
+  "name": "Lobelvix 25 mg Tablet",
+  "generic": "Losartan",
+  "form": "Tablet",
+  "strength": "25 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0467",
+  "name": "Noxipin 50 mg Tablet",
+  "generic": "Atenolol",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0468",
+  "name": "Siratan 50 mg Tablet",
+  "generic": "Metoprolol",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0469",
+  "name": "Losatrel 20 mg Tablet",
+  "generic": "Atorvastatin",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0470",
+  "name": "Tridutan 20 mg Tablet",
+  "generic": "Rosuvastatin",
+  "form": "Tablet",
+  "strength": "20 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0471",
+  "name": "Heltorquil 75 mg Tablet",
+  "generic": "Clopidogrel",
+  "form": "Tablet",
+  "strength": "75 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0472",
+  "name": "Zenotrel 75 mg Tablet",
+  "generic": "Aspirin",
+  "form": "Tablet",
+  "strength": "75 mg",
+  "maker": "Sample Labs",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0473",
+  "name": "Ultrel 100 mcg Tablet",
+  "generic": "Levothyroxine",
+  "form": "Tablet",
+  "strength": "100 mcg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0474",
+  "name": "Nolodol 5 mg Tablet",
+  "generic": "Prednisolone",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0475",
+  "name": "Favix 2 mg Tablet",
+  "generic": "Salbutamol",
+  "form": "Tablet",
+  "strength": "2 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0476",
+  "name": "Miphanex 60000 IU Capsule",
+  "generic": "Vitamin D3",
+  "form": "Capsule",
+  "strength": "60000 IU",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0477",
+  "name": "Exnovix 500 mg Tablet",
+  "generic": "Calcium Carbonate",
+  "form": "Tablet",
+  "strength": "500 mg",
+  "maker": "Sample Labs",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0478",
+  "name": "Rusadol 100 mg Tablet",
+  "generic": "Ferrous Ascorbate",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0479",
+  "name": "Peritrel 5 mg Tablet",
+  "generic": "Folic Acid",
+  "form": "Tablet",
+  "strength": "5 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0480",
+  "name": "Ruquanex 1500 mcg Tablet",
+  "generic": "Methylcobalamin",
+  "form": "Tablet",
+  "strength": "1500 mcg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0481",
+  "name": "Miximid Capsule",
+  "generic": "Multivitamin",
+  "form": "Capsule",
+  "strength": "",
+  "maker": "Fictional Biotech",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0482",
+  "name": "Cybelzole 21 g Sachet",
+  "generic": "Oral Rehydration Salts",
+  "form": "Sachet",
+  "strength": "21 g",
+  "maker": "Demo Pharma",
+  "pack": "1x1"
+ },
+ {
+  "id": "M0483",
+  "name": "Notorzen 1% Cream",
+  "generic": "Clotrimazole",
+  "form": "Cream",
+  "strength": "1%",
+  "maker": "Placeholder Remedies",
+  "pack": "15 g"
+ },
+ {
+  "id": "M0484",
+  "name": "Dodumax 2% Ointment",
+  "generic": "Mupirocin",
+  "form": "Ointment",
+  "strength": "2%",
+  "maker": "Example Healthcare",
+  "pack": "5 g"
+ },
+ {
+  "id": "M0485",
+  "name": "Gudelmax 0.1% Cream",
+  "generic": "Betamethasone",
+  "form": "Cream",
+  "strength": "0.1%",
+  "maker": "Placeholder Remedies",
+  "pack": "15 g"
+ },
+ {
+  "id": "M0486",
+  "name": "Kavix 150 mg Tablet",
+  "generic": "Fluconazole",
+  "form": "Tablet",
+  "strength": "150 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0487",
+  "name": "Bodelzole 400 mg Tablet",
+  "generic": "Albendazole",
+  "form": "Tablet",
+  "strength": "400 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0488",
+  "name": "Rutrel 12 mg Tablet",
+  "generic": "Ivermectin",
+  "form": "Tablet",
+  "strength": "12 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0489",
+  "name": "Fazole 10 mg/5 ml Syrup",
+  "generic": "Dextromethorphan",
+  "form": "Syrup",
+  "strength": "10 mg/5 ml",
+  "maker": "Example Healthcare",
+  "pack": "60 ml"
+ },
+ {
+  "id": "M0490",
+  "name": "Ruquil 30 mg Tablet",
+  "generic": "Ambroxol",
+  "form": "Tablet",
+  "strength": "30 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0491",
+  "name": "Kavenmax 2 mg Capsule",
+  "generic": "Loperamide",
+  "form": "Capsule",
+  "strength": "2 mg",
+  "maker": "Sample Labs",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0492",
+  "name": "Faratrel 50 mg Tablet",
+  "generic": "Sertraline",
+  "form": "Tablet",
+  "strength": "50 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0493",
+  "name": "Nophaova 10 mg Tablet",
+  "generic": "Escitalopram",
+  "form": "Tablet",
+  "strength": "10 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0494",
+  "name": "Pevenquil 300 mg Capsule",
+  "generic": "Gabapentin",
+  "form": "Capsule",
+  "strength": "300 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0495",
+  "name": "Karex 50 mg Capsule",
+  "generic": "Tramadol",
+  "form": "Capsule",
+  "strength": "50 mg",
+  "maker": "Demo Pharma",
+  "pack": "1x10"
+ },
+ {
+  "id": "M0496",
+  "name": "Cyrazen 650 mg Tablet",
+  "generic": "Paracetamol",
+  "form": "Tablet",
+  "strength": "650 mg",
+  "maker": "Example Healthcare",
+  "pack": "1x15"
+ },
+ {
+  "id": "M0497",
+  "name": "Quicorova 200 mg Tablet",
+  "generic": "Ibuprofen",
+  "form": "Tablet",
+  "strength": "200 mg",
+  "maker": "Fictional Biotech",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0498",
+  "name": "Bolar 50 mg Gel",
+  "generic": "Diclofenac",
+  "form": "Gel",
+  "strength": "50 mg",
+  "maker": "Mock Lifesciences",
+  "pack": "30 g"
+ },
+ {
+  "id": "M0499",
+  "name": "Rudutrel 100 mg Tablet",
+  "generic": "Aceclofenac",
+  "form": "Tablet",
+  "strength": "100 mg",
+  "maker": "Placeholder Remedies",
+  "pack": "1x30"
+ },
+ {
+  "id": "M0500",
+  "name": "Guripin 500 mg Syrup",
+  "generic": "Amoxicillin",
+  "form": "Syrup",
+  "strength": "500 mg",
+  "maker": "Fictional Biotech",
+  "pack": "60 ml"
+ }
+]

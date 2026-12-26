@@ -1,0 +1,90 @@
+{
+ "file": "bill-04-add.pdf",
+ "kind": "pdf",
+ "supplier": "Alpha Demo Distributors",
+ "invoiceNo": "ADD/26-27/0431",
+ "date": "25/12/2026",
+ "items": [
+  {
+   "name": "RUSAMAX 250 MG TABLET",
+   "batch": "VG9772",
+   "expiry": "01/2029",
+   "qty": 55,
+   "rate": 15.12,
+   "mrp": 21,
+   "amount": 831.6
+  },
+  {
+   "name": "CYCET 250 MG TABLET",
+   "batch": "TW5344",
+   "expiry": "04/2027",
+   "qty": 39,
+   "rate": 148.34,
+   "mrp": 221.5,
+   "amount": 5785.26
+  },
+  {
+   "name": "FAXITAN 50 MG TABLET",
+   "batch": "CT4748",
+   "expiry": "08/2029",
+   "qty": 26,
+   "rate": 121.47,
+   "mrp": 168.5,
+   "amount": 3158.22
+  },
+  {
+   "name": "SIMIDOL 50 MCG TABLET",
+   "batch": "HC3790",
+   "expiry": "06/2027",
+   "qty": 26,
+   "rate": 240.91,
+   "mrp": 356.5,
+   "amount": 6263.66
+  },
+  {
+   "name": "ZENEX 150 MG TABLET",
+   "batch": "AP8799",
+   "expiry": "03/2029",
+   "qty": 43,
+   "rate": 34.27,
+   "mrp": 46.5,
+   "amount": 1473.61
+  },
+  {
+   "name": "FASAVIX 20 MG TABLET",
+   "batch": "AK4641",
+   "expiry": "06/2029",
+   "qty": 23,
+   "rate": 110.36,
+   "mrp": 154,
+   "amount": 2538.28
+  },
+  {
+   "name": "EXNOTREL 400 MG SUSPENSION",
+   "batch": "PE3115",
+   "expiry": "06/2029",
+   "qty": 30,
+   "rate": 197.9,
+   "mrp": 288,
+   "amount": 5937
+  },
+  {
+   "name": "ULQUANEX 10 MG/5 ML SYRUP",
+   "batch": "SW8687",
+   "expiry": "10/2029",
+   "qty": 16,
+   "rate": 83.44,
+   "mrp": 130,
+   "amount": 1335.04
+  },
+  {
+   "name": "SITORQUIL 40 MG TABLET",
+   "batch": "TY2571",
+   "expiry": "06/2027",
+   "qty": 13,
+   "rate": 186.9,
+   "mrp": 281.5,
+   "amount": 2429.7
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "file": "bill-03-add.jpg",
+ "kind": "photo",
+ "supplier": "Alpha Demo Distributors",
+ "invoiceNo": "ADD/26-27/0408",
+ "date": "20/12/2026",
+ "items": [
+  {
+   "name": "BODELMAX 200 MG SYRUP",
+   "batch": "NG2843",
+   "expiry": "12/2029",
+   "qty": 47,
+   "rate": 221.8,
+   "mrp": 320.5,
+   "amount": 10424.6
+  },
+  {
+   "name": "NODUQUIL 40 MG TABLET",
+   "batch": "XK9282",
+   "expiry": "01/2029",
+   "qty": 32,
+   "rate": 89.98,
+   "mrp": 143.5,
+   "amount": 2879.36
+  },
+  {
+   "name": "RUXIQUIL 180 MG TABLET",
+   "batch": "YD3982",
+   "expiry": "01/2028",
+   "qty": 10,
+   "rate": 119.85,
+   "mrp": 184.5,
+   "amount": 1198.5
+  },
+  {
+   "name": "ZEQUAZEN 60000 IU CAPSULE",
+   "batch": "XL1153",
+   "expiry": "07/2029",
+   "qty": 5,
+   "rate": 187.93,
+   "mrp": 279.5,
+   "amount": 939.65
+  },
+  {
+   "name": "LOMID 2 MG TABLET",
+   "batch": "RC1099",
+   "expiry": "03/2029",
+   "qty": 59,
+   "rate": 123.34,
+   "mrp": 170.5,
+   "amount": 7277.06
+  },
+  {
+   "name": "VARIMAX 20 MG TABLET",
+   "batch": "SF1487",
+   "expiry": "11/2028",
+   "qty": 11,
+   "rate": 232.57,
+   "mrp": 328.5,
+   "amount": 2558.27
+  }
+ ]
+}

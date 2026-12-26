@@ -1,0 +1,54 @@
+{
+ "file": "bill-08-bspa.pdf",
+ "kind": "pdf",
+ "supplier": "Beta Sample Pharma Agencies",
+ "invoiceNo": "BSPA/26-27/0153",
+ "date": "25/12/2026",
+ "items": [
+  {
+   "name": "BOZOLE 400 MG TABLET",
+   "batch": "AN4294",
+   "expiry": "08/2029",
+   "qty": 45,
+   "rate": 184.08,
+   "mrp": 264.5,
+   "amount": 8283.6
+  },
+  {
+   "name": "TRIRAOVA 5 MG TABLET",
+   "batch": "ZF6107",
+   "expiry": "03/2028",
+   "qty": 52,
+   "rate": 193.32,
+   "mrp": 305,
+   "amount": 10052.64
+  },
+  {
+   "name": "SIVENPIN 50 MG TABLET",
+   "batch": "XL2060",
+   "expiry": "05/2027",
+   "qty": 10,
+   "rate": 247.89,
+   "mrp": 362.5,
+   "amount": 2478.9
+  },
+  {
+   "name": "PEDUDOL 10 MG TABLET",
+   "batch": "ZN9359",
+   "expiry": "11/2028",
+   "qty": 39,
+   "rate": 58.81,
+   "mrp": 92.5,
+   "amount": 2293.59
+  },
+  {
+   "name": "ULXIZEN 5 MG TABLET",
+   "batch": "BD7096",
+   "expiry": "11/2028",
+   "qty": 15,
+   "rate": 236.81,
+   "mrp": 355.5,
+   "amount": 3552.15
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "file": "bill-12-gems.pdf",
+ "kind": "pdf",
+ "supplier": "Gamma Example Medical Supplies",
+ "invoiceNo": "GEMS/26-27/0755",
+ "date": "21/12/2026",
+ "items": [
+  {
+   "name": "RUSADOL 100 MG TABLET",
+   "batch": "UG9205",
+   "expiry": "11/2029",
+   "qty": 10,
+   "rate": 255.62,
+   "mrp": 348.5,
+   "amount": 2556.2
+  },
+  {
+   "name": "LOBELVIX 25 MG TABLET",
+   "batch": "VX8235",
+   "expiry": "10/2028",
+   "qty": 14,
+   "rate": 146.55,
+   "mrp": 222.5,
+   "amount": 2051.7
+  },
+  {
+   "name": "RUQUALAR 500 MG SUSPENSION",
+   "batch": "SS8299",
+   "expiry": "08/2027",
+   "qty": 46,
+   "rate": 151.62,
+   "mrp": 242,
+   "amount": 6974.52
+  },
+  {
+   "name": "RUDUTREL 100 MG TABLET",
+   "batch": "AD7172",
+   "expiry": "01/2027",
+   "qty": 5,
+   "rate": 266.54,
+   "mrp": 383,
+   "amount": 1332.7
+  },
+  {
+   "name": "EXQUANEX 12 MG TABLET",
+   "batch": "PP4181",
+   "expiry": "02/2027",
+   "qty": 18,
+   "rate": 202.96,
+   "mrp": 309.5,
+   "amount": 3653.28
+  },
+  {
+   "name": "GUDUCET 1% CREAM",
+   "batch": "YD1075",
+   "expiry": "10/2027",
+   "qty": 3,
+   "rate": 247.34,
+   "mrp": 339,
+   "amount": 742.02
+  },
+  {
+   "name": "NORAZOLE 2 MG TABLET",
+   "batch": "JH4952",
+   "expiry": "09/2029",
+   "qty": 54,
+   "rate": 53.98,
+   "mrp": 85.5,
+   "amount": 2914.92
+  },
+  {
+   "name": "GUTORZOLE 20 MG CAPSULE",
+   "batch": "GU5629",
+   "expiry": "01/2029",
+   "qty": 27,
+   "rate": 202.93,
+   "mrp": 296.5,
+   "amount": 5479.11
+  },
+  {
+   "name": "GUPHAVIX 250 MG TABLET",
+   "batch": "SP2183",
+   "expiry": "02/2028",
+   "qty": 26,
+   "rate": 16.49,
+   "mrp": 23.5,
+   "amount": 428.74
+  }
+ ]
+}

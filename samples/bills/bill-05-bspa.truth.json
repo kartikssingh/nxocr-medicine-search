@@ -1,0 +1,63 @@
+{
+ "file": "bill-05-bspa.png",
+ "kind": "png",
+ "supplier": "Beta Sample Pharma Agencies",
+ "invoiceNo": "BSPA/26-27/0465",
+ "date": "02/12/2026",
+ "items": [
+  {
+   "name": "DOQUACET 150 MG TABLET",
+   "batch": "LJ6384",
+   "expiry": "10/2027",
+   "qty": 47,
+   "rate": 252.93,
+   "mrp": 386,
+   "amount": 11887.71
+  },
+  {
+   "name": "QUIRALAR 5 MG TABLET",
+   "batch": "YT2172",
+   "expiry": "06/2027",
+   "qty": 9,
+   "rate": 184.95,
+   "mrp": 296.5,
+   "amount": 1664.55
+  },
+  {
+   "name": "VALAR 100 MG TABLET",
+   "batch": "YF3822",
+   "expiry": "05/2027",
+   "qty": 18,
+   "rate": 219.5,
+   "mrp": 337,
+   "amount": 3951
+  },
+  {
+   "name": "KASAVIX 50 MCG TABLET",
+   "batch": "EL1249",
+   "expiry": "11/2029",
+   "qty": 25,
+   "rate": 193.02,
+   "mrp": 262,
+   "amount": 4825.5
+  },
+  {
+   "name": "QUITREL 10 MG TABLET",
+   "batch": "FM7476",
+   "expiry": "05/2028",
+   "qty": 53,
+   "rate": 100.68,
+   "mrp": 137,
+   "amount": 5336.04
+  },
+  {
+   "name": "RUSAMAX 250 MG TABLET",
+   "batch": "SY2682",
+   "expiry": "09/2028",
+   "qty": 15,
+   "rate": 139.62,
+   "mrp": 215.5,
+   "amount": 2094.3
+  }
+ ]
+}

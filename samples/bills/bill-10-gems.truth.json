@@ -1,0 +1,54 @@
+{
+ "file": "bill-10-gems.png",
+ "kind": "png",
+ "supplier": "Gamma Example Medical Supplies",
+ "invoiceNo": "GEMS/26-27/0868",
+ "date": "17/12/2026",
+ "items": [
+  {
+   "name": "CYSATAN 250 MG CAPSULE",
+   "batch": "RW1641",
+   "expiry": "03/2028",
+   "qty": 50,
+   "rate": 21.46,
+   "mrp": 33,
+   "amount": 1073
+  },
+  {
+   "name": "GULOTAN 10 MG SUSPENSION",
+   "batch": "JP1407",
+   "expiry": "12/2029",
+   "qty": 26,
+   "rate": 40.12,
+   "mrp": 64,
+   "amount": 1043.12
+  },
+  {
+   "name": "JOQUATAN 50 MG TABLET",
+   "batch": "ET9938",
+   "expiry": "04/2028",
+   "qty": 39,
+   "rate": 146.69,
+   "mrp": 230,
+   "amount": 5720.91
+  },
+  {
+   "name": "MIZEN 60000 IU CAPSULE",
+   "batch": "UA4391",
+   "expiry": "12/2028",
+   "qty": 49,
+   "rate": 130.35,
+   "mrp": 208.5,
+   "amount": 6387.15
+  },
+  {
+   "name": "EXTORQUIL SYRUP",
+   "batch": "WN2495",
+   "expiry": "09/2029",
+   "qty": 49,
+   "rate": 198.76,
+   "mrp": 283,
+   "amount": 9739.24
+  }
+ ]
+}

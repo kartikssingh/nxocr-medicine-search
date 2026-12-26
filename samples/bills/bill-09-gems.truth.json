@@ -1,0 +1,54 @@
+{
+ "file": "bill-09-gems.png",
+ "kind": "png",
+ "supplier": "Gamma Example Medical Supplies",
+ "invoiceNo": "GEMS/26-27/0126",
+ "date": "12/12/2026",
+ "items": [
+  {
+   "name": "DOCET 80 MG TABLET",
+   "batch": "RZ5342",
+   "expiry": "05/2029",
+   "qty": 13,
+   "rate": 42.52,
+   "mrp": 59,
+   "amount": 552.76
+  },
+  {
+   "name": "NODELTAN 250 MG TABLET",
+   "batch": "HL2548",
+   "expiry": "09/2027",
+   "qty": 40,
+   "rate": 193.15,
+   "mrp": 291.5,
+   "amount": 7726
+  },
+  {
+   "name": "KAVIX 150 MG TABLET",
+   "batch": "BF6182",
+   "expiry": "03/2028",
+   "qty": 58,
+   "rate": 148.27,
+   "mrp": 203,
+   "amount": 8599.66
+  },
+  {
+   "name": "MIPHAVIX 500 MG TABLET",
+   "batch": "CE8046",
+   "expiry": "01/2029",
+   "qty": 50,
+   "rate": 38.28,
+   "mrp": 57.5,
+   "amount": 1914
+  },
+  {
+   "name": "ZETREL 10 MG SYRUP",
+   "batch": "CM3288",
+   "expiry": "01/2028",
+   "qty": 10,
+   "rate": 54.15,
+   "mrp": 77.5,
+   "amount": 541.5
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "M0115",
+    "name": "Cysatan 250 mg Capsule",
+    "generic": "Amoxicillin",
+    "form": "Capsule",
+    "strength": "250 mg",
+    "maker": "Placeholder Remedies",
+    "pack": "1x10",
+    "score": 0.8849
+  },
+  {
+    "id": "M0225",
+    "name": "Vaquazen 250 mg Capsule",
+    "generic": "Amoxicillin",
+    "form": "Capsule",
+    "strength": "250 mg",
+    "maker": "Demo Pharma",
+    "pack": "1x15",
+    "score": 0.8581
+  },
+  {
+    "id": "M0335",
+    "name": "Ulxinex 250 mg Capsule",
+    "generic": "Amoxicillin",
+    "form": "Capsule",
+    "strength": "250 mg",
+    "maker": "Mock Lifesciences",
+    "pack": "1x15",
+    "score": 0.8569
+  },
+  {
+    "id": "M0445",
+    "name": "Siphazole 500 mg Capsule",
+    "generic": "Amoxicillin",
+    "form": "Capsule",
+    "strength": "500 mg",
+    "maker": "Demo Pharma",
+    "pack": "1x15",
+    "score": 0.7611
+  },
+  {
+    "id": "M0390",
+    "name": "Quipin 500 mg Capsule",
+    "generic": "Amoxicillin",
+    "form": "Capsule",
+    "strength": "500 mg",
+    "maker": "Sample Labs",
+    "pack": "1x15",
+    "score": 0.7506
+  }
+]

@@ -1,0 +1,317 @@
+{
+  "machine": {
+    "cpu": "AMD Ryzen 7 7840HS w/ Radeon 780M Graphics",
+    "cores": 16,
+    "node": "v22.23.3"
+  },
+  "engines": {
+    "paddleocr (PDFs read from their text layer)": {
+      "all": {
+        "bills": 12,
+        "lines": 84,
+        "fields": 588,
+        "right": 588,
+        "fieldAccuracy": 100,
+        "perField": {
+          "name": 100,
+          "batch": 100,
+          "expiry": 100,
+          "qty": 100,
+          "rate": 100,
+          "mrp": 100,
+          "amount": 100
+        },
+        "extraLines": 0,
+        "invoiceNoRight": 12,
+        "supplierRight": 12,
+        "msMedian": 571,
+        "msMax": 1129
+      },
+      "byKind": {
+        "png": {
+          "bills": 6,
+          "lines": 41,
+          "fields": 287,
+          "right": 287,
+          "fieldAccuracy": 100,
+          "perField": {
+            "name": 100,
+            "batch": 100,
+            "expiry": 100,
+            "qty": 100,
+            "rate": 100,
+            "mrp": 100,
+            "amount": 100
+          },
+          "extraLines": 0,
+          "invoiceNoRight": 6,
+          "supplierRight": 6,
+          "msMedian": 571,
+          "msMax": 879
+        },
+        "photo": {
+          "bills": 3,
+          "lines": 20,
+          "fields": 140,
+          "right": 140,
+          "fieldAccuracy": 100,
+          "perField": {
+            "name": 100,
+            "batch": 100,
+            "expiry": 100,
+            "qty": 100,
+            "rate": 100,
+            "mrp": 100,
+            "amount": 100
+          },
+          "extraLines": 0,
+          "invoiceNoRight": 3,
+          "supplierRight": 3,
+          "msMedian": 1107,
+          "msMax": 1129
+        },
+        "pdf": {
+          "bills": 3,
+          "lines": 23,
+          "fields": 161,
+          "right": 161,
+          "fieldAccuracy": 100,
+          "perField": {
+            "name": 100,
+            "batch": 100,
+            "expiry": 100,
+            "qty": 100,
+            "rate": 100,
+            "mrp": 100,
+            "amount": 100
+          },
+          "extraLines": 0,
+          "invoiceNoRight": 3,
+          "supplierRight": 3,
+          "msMedian": 18,
+          "msMax": 178
+        }
+      },
+      "maxRssMB": 552.2,
+      "perBill": [
+        {
+          "file": "bill-01-add.png",
+          "engine": "paddleocr",
+          "ms": 879,
+          "right": 63,
+          "fields": 63
+        },
+        {
+          "file": "bill-02-add.png",
+          "engine": "paddleocr",
+          "ms": 543,
+          "right": 49,
+          "fields": 49
+        },
+        {
+          "file": "bill-03-add.jpg",
+          "engine": "paddleocr",
+          "ms": 1007,
+          "right": 42,
+          "fields": 42
+        },
+        {
+          "file": "bill-04-add.pdf",
+          "engine": "pdf-text",
+          "ms": 178,
+          "right": 63,
+          "fields": 63
+        },
+        {
+          "file": "bill-05-bspa.png",
+          "engine": "paddleocr",
+          "ms": 571,
+          "right": 42,
+          "fields": 42
+        },
+        {
+          "file": "bill-06-bspa.png",
+          "engine": "paddleocr",
+          "ms": 662,
+          "right": 63,
+          "fields": 63
+        },
+        {
+          "file": "bill-07-bspa.jpg",
+          "engine": "paddleocr",
+          "ms": 1107,
+          "right": 42,
+          "fields": 42
+        },
+        {
+          "file": "bill-08-bspa.pdf",
+          "engine": "pdf-text",
+          "ms": 18,
+          "right": 35,
+          "fields": 35
+        },
+        {
+          "file": "bill-09-gems.png",
+          "engine": "paddleocr",
+          "ms": 461,
+          "right": 35,
+          "fields": 35
+        },
+        {
+          "file": "bill-10-gems.png",
+          "engine": "paddleocr",
+          "ms": 456,
+          "right": 35,
+          "fields": 35
+        },
+        {
+          "file": "bill-11-gems.jpg",
+          "engine": "paddleocr",
+          "ms": 1129,
+          "right": 56,
+          "fields": 56
+        },
+        {
+          "file": "bill-12-gems.pdf",
+          "engine": "pdf-text",
+          "ms": 16,
+          "right": 63,
+          "fields": 63
+        }
+      ]
+    },
+    "tesseract (images only)": {
+      "all": {
+        "bills": 9,
+        "lines": 61,
+        "fields": 427,
+        "right": 390,
+        "fieldAccuracy": 91.3,
+        "perField": {
+          "name": 93.4,
+          "batch": 85.2,
+          "expiry": 95.1,
+          "qty": 96.7,
+          "rate": 86.9,
+          "mrp": 90.2,
+          "amount": 91.8
+        },
+        "extraLines": 0,
+        "invoiceNoRight": 9,
+        "supplierRight": 9,
+        "msMedian": 849,
+        "msMax": 1209
+      },
+      "byKind": {
+        "png": {
+          "bills": 6,
+          "lines": 41,
+          "fields": 287,
+          "right": 280,
+          "fieldAccuracy": 97.6,
+          "perField": {
+            "name": 100,
+            "batch": 90.2,
+            "expiry": 95.1,
+            "qty": 100,
+            "rate": 100,
+            "mrp": 97.6,
+            "amount": 100
+          },
+          "extraLines": 0,
+          "invoiceNoRight": 6,
+          "supplierRight": 6,
+          "msMedian": 796,
+          "msMax": 1209
+        },
+        "photo": {
+          "bills": 3,
+          "lines": 20,
+          "fields": 140,
+          "right": 110,
+          "fieldAccuracy": 78.6,
+          "perField": {
+            "name": 80,
+            "batch": 75,
+            "expiry": 95,
+            "qty": 90,
+            "rate": 60,
+            "mrp": 75,
+            "amount": 75
+          },
+          "extraLines": 0,
+          "invoiceNoRight": 3,
+          "supplierRight": 3,
+          "msMedian": 869,
+          "msMax": 922
+        }
+      },
+      "maxRssMB": 356.5,
+      "perBill": [
+        {
+          "file": "bill-01-add.png",
+          "engine": "tesseract",
+          "ms": 1209,
+          "right": 61,
+          "fields": 63
+        },
+        {
+          "file": "bill-02-add.png",
+          "engine": "tesseract",
+          "ms": 759,
+          "right": 49,
+          "fields": 49
+        },
+        {
+          "file": "bill-03-add.jpg",
+          "engine": "tesseract",
+          "ms": 869,
+          "right": 35,
+          "fields": 42
+        },
+        {
+          "file": "bill-05-bspa.png",
+          "engine": "tesseract",
+          "ms": 796,
+          "right": 41,
+          "fields": 42
+        },
+        {
+          "file": "bill-06-bspa.png",
+          "engine": "tesseract",
+          "ms": 980,
+          "right": 60,
+          "fields": 63
+        },
+        {
+          "file": "bill-07-bspa.jpg",
+          "engine": "tesseract",
+          "ms": 849,
+          "right": 34,
+          "fields": 42
+        },
+        {
+          "file": "bill-09-gems.png",
+          "engine": "tesseract",
+          "ms": 642,
+          "right": 34,
+          "fields": 35
+        },
+        {
+          "file": "bill-10-gems.png",
+          "engine": "tesseract",
+          "ms": 653,
+          "right": 35,
+          "fields": 35
+        },
+        {
+          "file": "bill-11-gems.jpg",
+          "engine": "tesseract",
+          "ms": 922,
+          "right": 41,
+          "fields": 56
+        }
+      ]
+    }
+  }
+}

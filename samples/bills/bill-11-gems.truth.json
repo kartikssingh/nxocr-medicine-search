@@ -1,0 +1,81 @@
+{
+ "file": "bill-11-gems.jpg",
+ "kind": "photo",
+ "supplier": "Gamma Example Medical Supplies",
+ "invoiceNo": "GEMS/26-27/0283",
+ "date": "11/12/2026",
+ "items": [
+  {
+   "name": "ULXINEX 250 MG CAPSULE",
+   "batch": "EL5095",
+   "expiry": "04/2028",
+   "qty": 59,
+   "rate": 51.49,
+   "mrp": 80.5,
+   "amount": 3037.91
+  },
+  {
+   "name": "ULXIZEN 5 MG TABLET",
+   "batch": "MH2074",
+   "expiry": "10/2027",
+   "qty": 39,
+   "rate": 212.63,
+   "mrp": 340.5,
+   "amount": 8292.57
+  },
+  {
+   "name": "JOLOTAN 75 MG TABLET",
+   "batch": "UF8216",
+   "expiry": "12/2027",
+   "qty": 5,
+   "rate": 174.56,
+   "mrp": 253,
+   "amount": 872.8
+  },
+  {
+   "name": "EXZOLE 250 MG TABLET",
+   "batch": "LY3811",
+   "expiry": "05/2027",
+   "qty": 38,
+   "rate": 81.57,
+   "mrp": 118,
+   "amount": 3099.66
+  },
+  {
+   "name": "RUPHAMAX 10 MG SUSPENSION",
+   "batch": "XH3643",
+   "expiry": "10/2028",
+   "qty": 56,
+   "rate": 108.3,
+   "mrp": 157,
+   "amount": 6064.8
+  },
+  {
+   "name": "DODOL 100 MG CAPSULE",
+   "batch": "LL7226",
+   "expiry": "03/2028",
+   "qty": 6,
+   "rate": 101.5,
+   "mrp": 163,
+   "amount": 609
+  },
+  {
+   "name": "HELPIN 50 MG TABLET",
+   "batch": "XA7861",
+   "expiry": "09/2029",
+   "qty": 31,
+   "rate": 212.42,
+   "mrp": 332.5,
+   "amount": 6585.02
+  },
+  {
+   "name": "HELZOLE 2 MG CAPSULE",
+   "batch": "XA1310",
+   "expiry": "09/2029",
+   "qty": 45,
+   "rate": 230.11,
+   "mrp": 341,
+   "amount": 10354.95
+  }
+ ]
+}

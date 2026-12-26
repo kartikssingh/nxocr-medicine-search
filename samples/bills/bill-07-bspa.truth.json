@@ -1,0 +1,63 @@
+{
+ "file": "bill-07-bspa.jpg",
+ "kind": "photo",
+ "supplier": "Beta Sample Pharma Agencies",
+ "invoiceNo": "BSPA/26-27/0191",
+ "date": "17/12/2026",
+ "items": [
+  {
+   "name": "QUIDUCET 300 MG CAPSULE",
+   "batch": "BS9966",
+   "expiry": "09/2029",
+   "qty": 20,
+   "rate": 63.65,
+   "mrp": 88.5,
+   "amount": 1273
+  },
+  {
+   "name": "PESAVIX 500 MG TABLET",
+   "batch": "GD2819",
+   "expiry": "04/2027",
+   "qty": 29,
+   "rate": 106.75,
+   "mrp": 167.5,
+   "amount": 3095.75
+  },
+  {
+   "name": "NODUREX 100 MG TABLET",
+   "batch": "NB9154",
+   "expiry": "10/2028",
+   "qty": 2,
+   "rate": 74.82,
+   "mrp": 107,
+   "amount": 149.64
+  },
+  {
+   "name": "ULDOL 2 MG CAPSULE",
+   "batch": "VC7752",
+   "expiry": "09/2029",
+   "qty": 23,
+   "rate": 167.84,
+   "mrp": 227.5,
+   "amount": 3860.32
+  },
+  {
+   "name": "BOXILAR 150 MG TABLET",
+   "batch": "CP3461",
+   "expiry": "06/2029",
+   "qty": 55,
+   "rate": 136.7,
+   "mrp": 217.5,
+   "amount": 7518.5
+  },
+  {
+   "name": "SIRADOL 10 MG/5 ML SYRUP",
+   "batch": "ZY6756",
+   "expiry": "12/2027",
+   "qty": 35,
+   "rate": 12.52,
+   "mrp": 20,
+   "amount": 438.2
+  }
+ ]
+}

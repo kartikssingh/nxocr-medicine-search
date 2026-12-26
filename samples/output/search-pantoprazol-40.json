@@ -1,0 +1,32 @@
+[
+  {
+    "id": "M0455",
+    "name": "Jolopin 40 mg Tablet",
+    "generic": "Pantoprazole",
+    "form": "Tablet",
+    "strength": "40 mg",
+    "maker": "Mock Lifesciences",
+    "pack": "1x30",
+    "score": 0.5034
+  },
+  {
+    "id": "M0345",
+    "name": "Mirex 40 mg Tablet",
+    "generic": "Pantoprazole",
+    "form": "Tablet",
+    "strength": "40 mg",
+    "maker": "Placeholder Remedies",
+    "pack": "1x15",
+    "score": 0.459
+  },
+  {
+    "id": "M0015",
+    "name": "Noduquil 40 mg Tablet",
+    "generic": "Pantoprazole",
+    "form": "Tablet",
+    "strength": "40 mg",
+    "maker": "Mock Lifesciences",
+    "pack": "1x10",
+    "score": 0.4542
+  }
+]

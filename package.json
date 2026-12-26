@@ -1,0 +1,23 @@
+{
+  "name": "nxocr-medicine-search",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demo: read supplier bills with PaddleOCR on ONNX Runtime (Tesseract fallback), and find similar medicines with int8 n-gram embeddings.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=20" },
+  "bin": { "nxocr": "bin/nxocr.js", "medsearch": "bin/medsearch.js" },
+  "scripts": {
+    "models": "node scripts/fetch-models.js",
+    "test": "node --test --test-concurrency=1 \"test/*.test.js\"",
+    "bench": "node scripts/bench-search.js && node scripts/bench-ocr.js"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "jpeg-js": "0.4.4",
+    "onnxruntime-node": "1.20.1",
+    "pdfjs-dist": "4.10.38",
+    "pngjs": "7.0.0",
+    "tesseract.js": "7.0.0"
+  }
+}

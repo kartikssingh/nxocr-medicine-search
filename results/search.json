@@ -1,0 +1,19 @@
+{
+  "medicines": 500,
+  "dimensions": 256,
+  "vectorBytes": 128000,
+  "buildMs": 14.3,
+  "misspeltQueries": 500,
+  "top1": 84.8,
+  "top5": 98.8,
+  "searchMsPerQuery": 0.145,
+  "similarSameMoleculeAt5": 95.9,
+  "synthetic": {
+    "rows": 41607,
+    "vectorMB": 10.65,
+    "fullScanMs": 10.63
+  },
+  "rssMB": 71.6,
+  "node": "v22.23.3",
+  "cpu": "AMD Ryzen 7 7840HS w/ Radeon 780M Graphics"
+}

@@ -1,0 +1,90 @@
+{
+ "file": "bill-06-bspa.png",
+ "kind": "png",
+ "supplier": "Beta Sample Pharma Agencies",
+ "invoiceNo": "BSPA/26-27/0202",
+ "date": "14/12/2026",
+ "items": [
+  {
+   "name": "FAZEN 250 MG TABLET",
+   "batch": "CR9347",
+   "expiry": "03/2029",
+   "qty": 35,
+   "rate": 67.32,
+   "mrp": 95,
+   "amount": 2356.2
+  },
+  {
+   "name": "ULMAX 5 MG TABLET",
+   "batch": "RC2786",
+   "expiry": "05/2029",
+   "qty": 32,
+   "rate": 79.22,
+   "mrp": 115,
+   "amount": 2535.04
+  },
+  {
+   "name": "MIQUAZEN 50 MG TABLET",
+   "batch": "KT3266",
+   "expiry": "06/2028",
+   "qty": 31,
+   "rate": 243.15,
+   "mrp": 384,
+   "amount": 7537.65
+  },
+  {
+   "name": "EXDELZOLE 10 MG/5 ML SYRUP",
+   "batch": "CD4876",
+   "expiry": "01/2027",
+   "qty": 49,
+   "rate": 175.75,
+   "mrp": 277.5,
+   "amount": 8611.75
+  },
+  {
+   "name": "KAOVA 200 MG SYRUP",
+   "batch": "PY2744",
+   "expiry": "03/2028",
+   "qty": 17,
+   "rate": 40.04,
+   "mrp": 56.5,
+   "amount": 680.68
+  },
+  {
+   "name": "MICET 500 MG SYRUP",
+   "batch": "ZH9001",
+   "expiry": "10/2027",
+   "qty": 3,
+   "rate": 40.62,
+   "mrp": 58.5,
+   "amount": 121.86
+  },
+  {
+   "name": "MIMAX 250 MG TABLET",
+   "batch": "TU4748",
+   "expiry": "02/2027",
+   "qty": 60,
+   "rate": 179.75,
+   "mrp": 249.5,
+   "amount": 10785
+  },
+  {
+   "name": "RUTAN 5 MG TABLET",
+   "batch": "XP4632",
+   "expiry": "02/2028",
+   "qty": 30,
+   "rate": 262.22,
+   "mrp": 370.5,
+   "amount": 7866.6
+  },
+  {
+   "name": "PEVENDOL 100 MG TABLET",
+   "batch": "YM4647",
+   "expiry": "07/2029",
+   "qty": 57,
+   "rate": 242.38,
+   "mrp": 330.5,
+   "amount": 13815.66
+  }
+ ]
+}
